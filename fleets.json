@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-11-28 20:38",
+  "updated_uk": "2026-11-28 21:03",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 654,
-      "with_mmsi": 456,
+      "listed": 655,
+      "with_mmsi": 458,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -762,7 +762,9 @@
         {
           "name": "Maersk Bogor",
           "imo": "9394882",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "563514000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Maersk Borneo",
@@ -3930,6 +3932,12 @@
           "imo": "9355367",
           "mmsi": "477552400",
           "via": "aisstream"
+        },
+        {
+          "name": "ALVA MAERSK",
+          "imo": "9961817",
+          "mmsi": "219734000",
+          "via": "aisstream"
         }
       ]
     },
@@ -3946,8 +3954,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 850,
-      "with_mmsi": 590,
+      "listed": 853,
+      "with_mmsi": 593,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -8888,6 +8896,24 @@
           "name": "MSC STAR R",
           "imo": "9210050",
           "mmsi": "636015031",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC MONTSERRAT III",
+          "imo": "9294549",
+          "mmsi": "636023719",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC CANDIDA",
+          "imo": "9946714",
+          "mmsi": "636023267",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC KANOKO",
+          "imo": "9842102",
+          "mmsi": "636019214",
           "via": "aisstream"
         }
       ]
@@ -16226,7 +16252,8 @@
         {
           "name": "YM WIDTH",
           "mmsi": "563281800",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9708447"
         },
         {
           "name": "YM CELEBRITY",
@@ -16622,12 +16649,14 @@
       "source_date": "2026-11-10",
       "note": "Partial, and this entry is for NYK's non-container fleets (car carriers, bulk, tankers and so on). NYK's boxships are listed under Ocean Network Express (ONE).",
       "listed": 54,
-      "with_mmsi": 40,
+      "with_mmsi": 41,
       "ships": [
         {
           "name": "NYK Altair",
           "imo": "9468308",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "431710000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "NYK Aphrodite",
