@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-11-29 18:20",
+  "updated_uk": "2026-11-29 19:24",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 659,
-      "with_mmsi": 466,
+      "listed": 660,
+      "with_mmsi": 468,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -711,7 +711,9 @@
         {
           "name": "Maersk Batam",
           "imo": "9355331",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "565810000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Maersk Battler",
@@ -3970,6 +3972,12 @@
           "imo": "9215907",
           "mmsi": "563458000",
           "via": "aisstream"
+        },
+        {
+          "name": "NORDBORG MAERSK",
+          "imo": "9885142",
+          "mmsi": "219027760",
+          "via": "aisstream"
         }
       ]
     },
@@ -3987,7 +3995,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
       "listed": 859,
-      "with_mmsi": 601,
+      "with_mmsi": 603,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -4423,7 +4431,9 @@
         {
           "name": "MSC Azov",
           "imo": "9605255",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "229620000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Banu",
@@ -4511,7 +4521,9 @@
         {
           "name": "MSC Bianca",
           "imo": "9770749",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636019021",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Bilbao",
@@ -9006,7 +9018,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
       "listed": 334,
-      "with_mmsi": 273,
+      "with_mmsi": 274,
       "ships": [
         {
           "name": "CMA CGM",
@@ -10039,7 +10051,9 @@
         {
           "name": "CMA CGM Tage",
           "imo": "9674555",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "229988000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "CMA CGM Tancredi",
