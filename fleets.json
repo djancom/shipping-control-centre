@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-11-28 21:03",
+  "updated_uk": "2026-11-29 01:41",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 655,
-      "with_mmsi": 458,
+      "listed": 656,
+      "with_mmsi": 460,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -875,7 +875,9 @@
         {
           "name": "Maersk Casablanca",
           "imo": "9525467",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "477423100",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Maersk Challenger",
@@ -3938,6 +3940,12 @@
           "imo": "9961817",
           "mmsi": "219734000",
           "via": "aisstream"
+        },
+        {
+          "name": "MAERSK EVERGLADES",
+          "imo": "9928205",
+          "mmsi": "352002391",
+          "via": "aisstream"
         }
       ]
     },
@@ -3954,8 +3962,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 853,
-      "with_mmsi": 593,
+      "listed": 855,
+      "with_mmsi": 595,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -8878,7 +8886,8 @@
         {
           "name": "MSC OLIVIA",
           "mmsi": "636022723",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9954761"
         },
         {
           "name": "MSC DURBAN IV",
@@ -8914,6 +8923,18 @@
           "name": "MSC KANOKO",
           "imo": "9842102",
           "mmsi": "636019214",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC DARIA",
+          "imo": "9927287",
+          "mmsi": "636022441",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC TIA V",
+          "imo": "9232113",
+          "mmsi": "636027047",
           "via": "aisstream"
         }
       ]
@@ -15485,7 +15506,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without a YM prefix are missing until heard or pasted in.",
       "listed": 133,
-      "with_mmsi": 100,
+      "with_mmsi": 101,
       "ships": [
         {
           "name": "YM Advance",
@@ -16096,7 +16117,9 @@
         {
           "name": "YM Winner",
           "imo": "9684689",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "563282100",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "YM Wisdom",
