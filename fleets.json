@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-11-29 01:41",
+  "updated_uk": "2026-11-29 02:14",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 656,
-      "with_mmsi": 460,
+      "listed": 657,
+      "with_mmsi": 461,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -3946,6 +3946,12 @@
           "imo": "9928205",
           "mmsi": "352002391",
           "via": "aisstream"
+        },
+        {
+          "name": "MAERSK CHACHAI",
+          "imo": "9525388",
+          "mmsi": "477174900",
+          "via": "aisstream"
         }
       ]
     },
@@ -3962,8 +3968,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 855,
-      "with_mmsi": 595,
+      "listed": 858,
+      "with_mmsi": 600,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -4556,7 +4562,9 @@
         {
           "name": "MSC Cadiz",
           "imo": "9480203",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "255917359",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Caitlin",
@@ -6413,7 +6421,9 @@
         {
           "name": "MSC Pina",
           "imo": "9339272",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "372973000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Pioneer",
@@ -8935,6 +8945,24 @@
           "name": "MSC TIA V",
           "imo": "9232113",
           "mmsi": "636027047",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC ORSOLA",
+          "imo": "9946726",
+          "mmsi": "636023398",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC WIND II",
+          "imo": "9173135",
+          "mmsi": "636016575",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC KEY F",
+          "imo": "9338278",
+          "mmsi": "209739000",
           "via": "aisstream"
         }
       ]
