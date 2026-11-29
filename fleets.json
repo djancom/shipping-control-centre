@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-11-29 02:14",
+  "updated_uk": "2026-11-29 09:30",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -117,7 +117,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
       "listed": 657,
-      "with_mmsi": 461,
+      "with_mmsi": 462,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -1510,7 +1510,9 @@
         {
           "name": "Maersk Jewel",
           "imo": "9292759",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "352005322",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Maersk Jubail",
@@ -8981,8 +8983,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 332,
-      "with_mmsi": 269,
+      "listed": 333,
+      "with_mmsi": 270,
       "ships": [
         {
           "name": "CMA CGM",
@@ -10954,6 +10956,12 @@
         {
           "name": "CMA CGM INDIAN",
           "mmsi": "248363000",
+          "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM OSMIUM",
+          "imo": "9996757",
+          "mmsi": "248002000",
           "via": "aisstream"
         }
       ]
@@ -16340,8 +16348,8 @@
       "source": "Wikidata (CC0), ships with a ZIM name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without a ZIM prefix are missing until heard or pasted in.",
-      "listed": 59,
-      "with_mmsi": 42,
+      "listed": 60,
+      "with_mmsi": 43,
       "ships": [
         {
           "name": "Zim Antwerp",
@@ -16681,6 +16689,12 @@
           "name": "ZIM DIAMOND",
           "imo": "9968047",
           "mmsi": "563291800",
+          "via": "aisstream"
+        },
+        {
+          "name": "ZIM PEARL",
+          "imo": "9967990",
+          "mmsi": "563293400",
           "via": "aisstream"
         }
       ]
