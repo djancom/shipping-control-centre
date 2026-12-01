@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-11-30 11:49",
+  "updated_uk": "2026-11-30 23:53",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 663,
-      "with_mmsi": 472,
+      "listed": 664,
+      "with_mmsi": 474,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -2525,7 +2525,9 @@
         {
           "name": "Maersk Taurus",
           "imo": "9334674",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "565762000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Maersk Teesport",
@@ -3998,6 +4000,12 @@
           "imo": "9357975",
           "mmsi": "563052300",
           "via": "aisstream"
+        },
+        {
+          "name": "MAERSK TORINO",
+          "imo": "1040863",
+          "mmsi": "563336100",
+          "via": "aisstream"
         }
       ]
     },
@@ -4014,8 +4022,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 862,
-      "with_mmsi": 607,
+      "listed": 864,
+      "with_mmsi": 610,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -4302,7 +4310,9 @@
         {
           "name": "MSC Anya",
           "imo": "9297864",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636016424",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Anzu",
@@ -9040,6 +9050,18 @@
           "imo": "9477309",
           "mmsi": "636018105",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC UNITY VI",
+          "imo": "9169158",
+          "mmsi": "636027035",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC CALYPSO",
+          "imo": "9932036",
+          "mmsi": "636022443",
+          "via": "aisstream"
         }
       ]
     },
@@ -11086,8 +11108,8 @@
       "source": "Wikidata (CC0), ships with COSCO or OOCL in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Group list includes OOCL. Chartered ships without those prefixes are missing until heard or pasted in.",
-      "listed": 222,
-      "with_mmsi": 172,
+      "listed": 223,
+      "with_mmsi": 173,
       "ships": [
         {
           "name": "Cosco Aden",
@@ -12422,6 +12444,12 @@
           "name": "COSCO PIRAEUS",
           "imo": "9484364",
           "mmsi": "477001700",
+          "via": "aisstream"
+        },
+        {
+          "name": "OOCL SEATTLE",
+          "imo": "9984431",
+          "mmsi": "636023345",
           "via": "aisstream"
         }
       ]
@@ -14987,7 +15015,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without those prefixes are missing until heard or pasted in.",
       "listed": 114,
-      "with_mmsi": 95,
+      "with_mmsi": 97,
       "ships": [
         {
           "name": "HMM Algeciras",
@@ -15342,7 +15370,9 @@
         {
           "name": "Hyundai Oceanpia",
           "imo": "9183269",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "538009542",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Hyundai Paramount",
@@ -15423,7 +15453,9 @@
         {
           "name": "Hyundai Supreme",
           "imo": "9347619",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "538007487",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Hyundai T No.1005",
