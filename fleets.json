@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-11-30 23:53",
+  "updated_uk": "2026-12-01 02:29",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -117,7 +117,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
       "listed": 664,
-      "with_mmsi": 474,
+      "with_mmsi": 475,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -2407,7 +2407,9 @@
         {
           "name": "Maersk Shivling",
           "imo": "9728253",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636017104",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Maersk Sihanoukville",
@@ -4022,8 +4024,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 864,
-      "with_mmsi": 610,
+      "listed": 866,
+      "with_mmsi": 612,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -9062,6 +9064,18 @@
           "imo": "9932036",
           "mmsi": "636022443",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC MONICA CRISTINA",
+          "imo": "9932050",
+          "mmsi": "636022448",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC PANTERA",
+          "imo": "9975557",
+          "mmsi": "636024390",
+          "via": "aisstream"
         }
       ]
     },
@@ -11109,7 +11123,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Group list includes OOCL. Chartered ships without those prefixes are missing until heard or pasted in.",
       "listed": 223,
-      "with_mmsi": 173,
+      "with_mmsi": 174,
       "ships": [
         {
           "name": "Cosco Aden",
@@ -12226,7 +12240,9 @@
         {
           "name": "OOCL Zeebrugge",
           "imo": "9908140",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "477895500",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Oocl Zhoushan",
@@ -17236,7 +17252,7 @@
       "source_date": "2026-11-10",
       "note": "Partial, and this entry is for MOL's non-container fleets. MOL's boxships are listed under Ocean Network Express (ONE).",
       "listed": 83,
-      "with_mmsi": 44,
+      "with_mmsi": 45,
       "ships": [
         {
           "name": "MOL Advantage",
@@ -17408,7 +17424,9 @@
         {
           "name": "MOL Garland",
           "imo": "9535151",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "255805590",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MOL Gateway",
