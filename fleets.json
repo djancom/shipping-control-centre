@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-01 02:29",
+  "updated_uk": "2026-12-01 12:18",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 664,
-      "with_mmsi": 475,
+      "listed": 665,
+      "with_mmsi": 476,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -4008,6 +4008,12 @@
           "imo": "1040863",
           "mmsi": "563336100",
           "via": "aisstream"
+        },
+        {
+          "name": "MAERSK FLORENCE",
+          "imo": "9969053",
+          "mmsi": "563219800",
+          "via": "aisstream"
         }
       ]
     },
@@ -4024,8 +4030,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 866,
-      "with_mmsi": 612,
+      "listed": 867,
+      "with_mmsi": 613,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -9076,6 +9082,12 @@
           "imo": "9975557",
           "mmsi": "636024390",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC EDNA",
+          "imo": "1016680",
+          "mmsi": "636025330",
+          "via": "aisstream"
         }
       ]
     },
@@ -13343,8 +13355,8 @@
       "source": "Wikidata (CC0), ships with an EVER / Evergreen name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without an EVER prefix are missing until heard or pasted in.",
-      "listed": 286,
-      "with_mmsi": 230,
+      "listed": 288,
+      "with_mmsi": 232,
       "ships": [
         {
           "name": "Asia Evergreen",
@@ -15012,6 +15024,18 @@
           "name": "EVER BEADY",
           "imo": "9786982",
           "mmsi": "416033000",
+          "via": "aisstream"
+        },
+        {
+          "name": "EVER VISTA",
+          "imo": "9951020",
+          "mmsi": "563273800",
+          "via": "aisstream"
+        },
+        {
+          "name": "EVER MEMO",
+          "imo": "9935272",
+          "mmsi": "563237800",
           "via": "aisstream"
         }
       ]
