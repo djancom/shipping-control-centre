@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-02 11:22",
+  "updated_uk": "2026-12-02 17:33",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -3612,7 +3612,8 @@
         {
           "name": "MAASTRICHT MAERSK",
           "mmsi": "219045000",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9780483"
         },
         {
           "name": "MAERSK CHAMBAL",
@@ -4030,8 +4031,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 870,
-      "with_mmsi": 620,
+      "listed": 872,
+      "with_mmsi": 622,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -9114,6 +9115,18 @@
           "imo": "9360764",
           "mmsi": "255806448",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC PRECISION V",
+          "imo": "9450296",
+          "mmsi": "255806233",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC AGNA II",
+          "imo": "9509774",
+          "mmsi": "255806099",
+          "via": "aisstream"
         }
       ]
     },
@@ -9131,8 +9144,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 339,
-      "with_mmsi": 280,
+      "listed": 341,
+      "with_mmsi": 282,
       "ships": [
         {
           "name": "CMA CGM",
@@ -10857,7 +10870,8 @@
         {
           "name": "CMA CGM FORT BOURBON",
           "mmsi": "228466800",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9966752"
         },
         {
           "name": "CMA CGM ESMERALDA",
@@ -10933,7 +10947,8 @@
         {
           "name": "CMA CGM AFRICA TWO",
           "mmsi": "311043300",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9451927"
         },
         {
           "name": "CMA CGM SPRING",
@@ -11154,6 +11169,18 @@
           "name": "CMA CGM MASAI MARA",
           "imo": "9925825",
           "mmsi": "205178000",
+          "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM POINTE-NOIRE",
+          "imo": "9975246",
+          "mmsi": "256948000",
+          "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM SILVER",
+          "imo": "9996769",
+          "mmsi": "248051000",
           "via": "aisstream"
         }
       ]
@@ -12997,7 +13024,8 @@
         {
           "name": "ONE WREN",
           "mmsi": "431888000",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9784776"
         },
         {
           "name": "ONE MORE",
@@ -13418,8 +13446,8 @@
       "source": "Wikidata (CC0), ships with an EVER / Evergreen name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without an EVER prefix are missing until heard or pasted in.",
-      "listed": 288,
-      "with_mmsi": 232,
+      "listed": 289,
+      "with_mmsi": 233,
       "ships": [
         {
           "name": "Asia Evergreen",
@@ -15100,6 +15128,12 @@
           "imo": "9935272",
           "mmsi": "563237800",
           "via": "aisstream"
+        },
+        {
+          "name": "EVER FORTUNE",
+          "imo": "9467598",
+          "mmsi": "352005459",
+          "via": "aisstream"
         }
       ]
     },
@@ -15117,8 +15151,8 @@
       "source": "Wikidata (CC0), ships with a HYUNDAI or HMM name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without those prefixes are missing until heard or pasted in.",
-      "listed": 115,
-      "with_mmsi": 98,
+      "listed": 116,
+      "with_mmsi": 99,
       "ships": [
         {
           "name": "HMM Algeciras",
@@ -15801,6 +15835,12 @@
           "name": "HYUNDAI PRINCEPIA",
           "imo": "9761841",
           "mmsi": "374219000",
+          "via": "aisstream"
+        },
+        {
+          "name": "HMM GARAM",
+          "imo": "9869186",
+          "mmsi": "440981000",
           "via": "aisstream"
         }
       ]
