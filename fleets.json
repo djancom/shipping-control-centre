@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-02 17:33",
+  "updated_uk": "2026-12-03 13:53",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -117,7 +117,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
       "listed": 665,
-      "with_mmsi": 476,
+      "with_mmsi": 477,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -1374,7 +1374,9 @@
         {
           "name": "Maersk Hojo",
           "imo": "9457543",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636026116",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Maersk Honam",
@@ -4031,8 +4033,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 872,
-      "with_mmsi": 622,
+      "listed": 873,
+      "with_mmsi": 623,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -9127,6 +9129,12 @@
           "imo": "9509774",
           "mmsi": "255806099",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC MARITINA V",
+          "imo": "9294408",
+          "mmsi": "255805664",
+          "via": "aisstream"
         }
       ]
     },
@@ -11201,8 +11209,8 @@
       "source": "Wikidata (CC0), ships with COSCO or OOCL in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Group list includes OOCL. Chartered ships without those prefixes are missing until heard or pasted in.",
-      "listed": 225,
-      "with_mmsi": 176,
+      "listed": 226,
+      "with_mmsi": 178,
       "ships": [
         {
           "name": "Cosco Aden",
@@ -12205,7 +12213,9 @@
         {
           "name": "OOCL Norfolk",
           "imo": "9440045",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "477189700",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "OOCL Oakland",
@@ -12558,6 +12568,12 @@
           "imo": "9949766",
           "mmsi": "477116500",
           "via": "aisstream"
+        },
+        {
+          "name": "OOCL PIRAEUS",
+          "imo": "9908097",
+          "mmsi": "477886300",
+          "via": "aisstream"
         }
       ]
     },
@@ -12576,7 +12592,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Hapag ships are often named City Express, so a name search finds few of them. Add IMO or MMSI numbers to improve the list.",
       "listed": 26,
-      "with_mmsi": 21,
+      "with_mmsi": 22,
       "ships": [
         {
           "name": "Blue Sapphire",
@@ -12703,7 +12719,9 @@
         {
           "name": "Hapag-Lloyd ship 9943889",
           "imo": "9943889",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "211108330",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Kyoto Express",
@@ -12753,8 +12771,8 @@
       "source": "Wikidata (CC0), ships whose name starts with ONE, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. NYK, MOL and K Line container ships are operated as ONE. Chartered ships without an ONE prefix are missing until heard or pasted in.",
-      "listed": 120,
-      "with_mmsi": 101,
+      "listed": 121,
+      "with_mmsi": 102,
       "ships": [
         {
           "name": "One Apus",
@@ -13428,6 +13446,11 @@
           "imo": "9952725",
           "mmsi": "563296300",
           "via": "aisstream"
+        },
+        {
+          "name": "ONE OCEAN",
+          "mmsi": "232039309",
+          "via": "aisstream"
         }
       ]
     },
@@ -13446,8 +13469,8 @@
       "source": "Wikidata (CC0), ships with an EVER / Evergreen name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without an EVER prefix are missing until heard or pasted in.",
-      "listed": 289,
-      "with_mmsi": 233,
+      "listed": 290,
+      "with_mmsi": 234,
       "ships": [
         {
           "name": "Asia Evergreen",
@@ -15133,6 +15156,12 @@
           "name": "EVER FORTUNE",
           "imo": "9467598",
           "mmsi": "352005459",
+          "via": "aisstream"
+        },
+        {
+          "name": "EVER SOVEREIGN",
+          "imo": "9817561",
+          "mmsi": "311000641",
           "via": "aisstream"
         }
       ]
