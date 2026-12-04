@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-04 17:29",
+  "updated_uk": "2026-12-04 19:47",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -4058,8 +4058,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 882,
-      "with_mmsi": 634,
+      "listed": 883,
+      "with_mmsi": 636,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -5143,7 +5143,9 @@
         {
           "name": "MSC Emanuela",
           "imo": "9399052",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "353155000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Emirates",
@@ -9219,6 +9221,11 @@
           "imo": "9222120",
           "mmsi": "636021250",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC UGANDA",
+          "mmsi": "636025655",
+          "via": "aisstream"
         }
       ]
     },
@@ -9236,8 +9243,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 343,
-      "with_mmsi": 287,
+      "listed": 344,
+      "with_mmsi": 288,
       "ships": [
         {
           "name": "CMA CGM",
@@ -11293,6 +11300,12 @@
           "imo": "9951563",
           "mmsi": "249076000",
           "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM EUGENIE",
+          "imo": "9996991",
+          "mmsi": "249920000",
+          "via": "aisstream"
         }
       ]
     },
@@ -11313,7 +11326,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Group list includes OOCL. Chartered ships without those prefixes are missing until heard or pasted in.",
       "listed": 229,
-      "with_mmsi": 181,
+      "with_mmsi": 182,
       "ships": [
         {
           "name": "Cosco Aden",
@@ -12029,7 +12042,9 @@
         {
           "name": "OOCL Australia",
           "imo": "9332200",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "477504900",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "OOCL Bangkok",
@@ -15328,8 +15343,8 @@
       "source": "Wikidata (CC0), ships with a HYUNDAI or HMM name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without those prefixes are missing until heard or pasted in.",
-      "listed": 117,
-      "with_mmsi": 100,
+      "listed": 119,
+      "with_mmsi": 102,
       "ships": [
         {
           "name": "HMM Algeciras",
@@ -16025,6 +16040,17 @@
           "name": "HMM EMERALD",
           "imo": "9944493",
           "mmsi": "636023972",
+          "via": "aisstream"
+        },
+        {
+          "name": "HMM ALGECIRAS",
+          "mmsi": "440326000",
+          "via": "aisstream"
+        },
+        {
+          "name": "HMM BLESSING",
+          "imo": "9742170",
+          "mmsi": "440117000",
           "via": "aisstream"
         }
       ]
