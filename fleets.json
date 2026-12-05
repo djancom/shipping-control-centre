@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-05 20:40",
+  "updated_uk": "2026-12-05 23:30",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -4095,8 +4095,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 893,
-      "with_mmsi": 647,
+      "listed": 894,
+      "with_mmsi": 648,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -9326,6 +9326,12 @@
           "imo": "9139086",
           "mmsi": "636017245",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC MAPUTO",
+          "imo": "9967263",
+          "mmsi": "636023023",
+          "via": "aisstream"
         }
       ]
     },
@@ -9344,7 +9350,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
       "listed": 346,
-      "with_mmsi": 292,
+      "with_mmsi": 294,
       "ships": [
         {
           "name": "CMA CGM",
@@ -9731,7 +9737,9 @@
         {
           "name": "CMA CGM Fort St Louis",
           "imo": "9261889",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "209912000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "CMA CGM Fort St Pierre",
@@ -10302,7 +10310,9 @@
         {
           "name": "CMA CGM Rimbaud",
           "imo": "9635640",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "256490000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "CMA CGM Rio Grande",
@@ -13031,8 +13041,8 @@
       "source": "Wikidata (CC0), ships whose name starts with ONE, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. NYK, MOL and K Line container ships are operated as ONE. Chartered ships without an ONE prefix are missing until heard or pasted in.",
-      "listed": 123,
-      "with_mmsi": 105,
+      "listed": 124,
+      "with_mmsi": 106,
       "ships": [
         {
           "name": "One Apus",
@@ -13726,6 +13736,12 @@
           "imo": "9689603",
           "mmsi": "431241000",
           "via": "aisstream"
+        },
+        {
+          "name": "ONE HONG KONG",
+          "imo": "9395161",
+          "mmsi": "355271000",
+          "via": "aisstream"
         }
       ]
     },
@@ -13744,8 +13760,8 @@
       "source": "Wikidata (CC0), ships with an EVER / Evergreen name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without an EVER prefix are missing until heard or pasted in.",
-      "listed": 299,
-      "with_mmsi": 244,
+      "listed": 300,
+      "with_mmsi": 245,
       "ships": [
         {
           "name": "Asia Evergreen",
@@ -15493,6 +15509,12 @@
           "name": "EVER COMMAND",
           "imo": "9903267",
           "mmsi": "636021200",
+          "via": "aisstream"
+        },
+        {
+          "name": "EVER META",
+          "imo": "9935428",
+          "mmsi": "563268700",
           "via": "aisstream"
         }
       ]
