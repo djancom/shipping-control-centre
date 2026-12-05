@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-05 17:31",
+  "updated_uk": "2026-12-05 20:40",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 673,
-      "with_mmsi": 489,
+      "listed": 674,
+      "with_mmsi": 491,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -1131,7 +1131,9 @@
         {
           "name": "Maersk Emden",
           "imo": "9456769",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "219056000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Maersk Emerald",
@@ -4071,6 +4073,12 @@
           "imo": "9299044",
           "mmsi": "369340000",
           "via": "aisstream"
+        },
+        {
+          "name": "MAERSK CORSICA",
+          "imo": "9786188",
+          "mmsi": "563321400",
+          "via": "aisstream"
         }
       ]
     },
@@ -4087,8 +4095,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 891,
-      "with_mmsi": 645,
+      "listed": 893,
+      "with_mmsi": 647,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -9256,7 +9264,8 @@
         {
           "name": "MSC UGANDA",
           "mmsi": "636025655",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9974515"
         },
         {
           "name": "MSC CANCUN IV",
@@ -9304,6 +9313,18 @@
           "name": "MSC TAYLOR",
           "imo": "9932048",
           "mmsi": "636022447",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC SENEGAL",
+          "imo": "9974527",
+          "mmsi": "636025657",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC POLO II",
+          "imo": "9139086",
+          "mmsi": "636017245",
           "via": "aisstream"
         }
       ]
@@ -13723,8 +13744,8 @@
       "source": "Wikidata (CC0), ships with an EVER / Evergreen name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without an EVER prefix are missing until heard or pasted in.",
-      "listed": 298,
-      "with_mmsi": 243,
+      "listed": 299,
+      "with_mmsi": 244,
       "ships": [
         {
           "name": "Asia Evergreen",
@@ -15467,6 +15488,12 @@
           "imo": "9850795",
           "mmsi": "636026643",
           "via": "aisstream"
+        },
+        {
+          "name": "EVER COMMAND",
+          "imo": "9903267",
+          "mmsi": "636021200",
+          "via": "aisstream"
         }
       ]
     },
@@ -17046,8 +17073,8 @@
       "source": "Wikidata (CC0), ships with a ZIM name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without a ZIM prefix are missing until heard or pasted in.",
-      "listed": 60,
-      "with_mmsi": 43,
+      "listed": 61,
+      "with_mmsi": 44,
       "ships": [
         {
           "name": "Zim Antwerp",
@@ -17393,6 +17420,12 @@
           "name": "ZIM PEARL",
           "imo": "9967990",
           "mmsi": "563293400",
+          "via": "aisstream"
+        },
+        {
+          "name": "ZIM CORAL",
+          "imo": "9967964",
+          "mmsi": "563291700",
           "via": "aisstream"
         }
       ]
@@ -17762,7 +17795,7 @@
       "source_date": "2026-11-10",
       "note": "Partial, and this entry is for MOL's non-container fleets. MOL's boxships are listed under Ocean Network Express (ONE).",
       "listed": 83,
-      "with_mmsi": 45,
+      "with_mmsi": 46,
       "ships": [
         {
           "name": "MOL Advantage",
@@ -17880,7 +17913,9 @@
         {
           "name": "Mol Empire",
           "imo": "9407160",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "563280100",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MOL Endowment",
