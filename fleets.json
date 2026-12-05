@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-04 19:47",
+  "updated_uk": "2026-12-05 00:13",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -117,7 +117,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
       "listed": 669,
-      "with_mmsi": 482,
+      "with_mmsi": 483,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -2196,7 +2196,9 @@
         {
           "name": "Mærsk Recorder",
           "imo": "9207053",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "232007052",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Maersk Regensburg",
@@ -4058,8 +4060,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 883,
-      "with_mmsi": 636,
+      "listed": 886,
+      "with_mmsi": 640,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -4900,7 +4902,9 @@
         {
           "name": "MSC Coruna",
           "imo": "9480215",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "255917360",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Cristiana",
@@ -9225,6 +9229,24 @@
         {
           "name": "MSC UGANDA",
           "mmsi": "636025655",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC CANCUN IV",
+          "imo": "9403396",
+          "mmsi": "636020198",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC ALIZEE III",
+          "imo": "9243239",
+          "mmsi": "636027009",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC NAPOLI",
+          "imo": "9964209",
+          "mmsi": "636023840",
           "via": "aisstream"
         }
       ]
@@ -13612,8 +13634,8 @@
       "source": "Wikidata (CC0), ships with an EVER / Evergreen name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without an EVER prefix are missing until heard or pasted in.",
-      "listed": 293,
-      "with_mmsi": 238,
+      "listed": 294,
+      "with_mmsi": 239,
       "ships": [
         {
           "name": "Asia Evergreen",
@@ -15242,7 +15264,8 @@
         {
           "name": "EVER VAST",
           "mmsi": "563230600",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9950959"
         },
         {
           "name": "EVER CAREER",
@@ -15325,6 +15348,11 @@
           "name": "EVER EMIT",
           "imo": "1025241",
           "mmsi": "563331100",
+          "via": "aisstream"
+        },
+        {
+          "name": "EVER SAFE NO.1",
+          "mmsi": "477997311",
           "via": "aisstream"
         }
       ]
