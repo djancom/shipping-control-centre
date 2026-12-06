@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-06 04:20",
+  "updated_uk": "2026-12-06 12:09",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -4101,8 +4101,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 896,
-      "with_mmsi": 651,
+      "listed": 899,
+      "with_mmsi": 654,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -9351,6 +9351,24 @@
           "name": "MSC NOA ARIELA",
           "imo": "9946843",
           "mmsi": "636022606",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC VIVIANA",
+          "mmsi": "636017882",
+          "via": "aisstream",
+          "imo": "9777216"
+        },
+        {
+          "name": "MSC ZONDA III",
+          "imo": "9436472",
+          "mmsi": "255802470",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC CALAIS",
+          "imo": "9975600",
+          "mmsi": "636025329",
           "via": "aisstream"
         }
       ]
@@ -15560,7 +15578,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without those prefixes are missing until heard or pasted in.",
       "listed": 120,
-      "with_mmsi": 103,
+      "with_mmsi": 104,
       "ships": [
         {
           "name": "HMM Algeciras",
@@ -15910,7 +15928,9 @@
         {
           "name": "Hyundai Oakland",
           "imo": "9385013",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "440062000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Hyundai Oceanpia",
@@ -17843,7 +17863,7 @@
       "source_date": "2026-11-10",
       "note": "Partial, and this entry is for MOL's non-container fleets. MOL's boxships are listed under Ocean Network Express (ONE).",
       "listed": 83,
-      "with_mmsi": 46,
+      "with_mmsi": 47,
       "ships": [
         {
           "name": "MOL Advantage",
@@ -18282,7 +18302,9 @@
         {
           "name": "MOL Tribute",
           "imo": "9769295",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "431787000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MOL Triumph",
