@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-06 02:25",
+  "updated_uk": "2026-12-06 04:20",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 674,
-      "with_mmsi": 491,
+      "listed": 675,
+      "with_mmsi": 492,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -4079,6 +4079,12 @@
           "imo": "9786188",
           "mmsi": "563321400",
           "via": "aisstream"
+        },
+        {
+          "name": "MAERSK NUBA",
+          "imo": "9356115",
+          "mmsi": "477552100",
+          "via": "aisstream"
         }
       ]
     },
@@ -4095,8 +4101,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 895,
-      "with_mmsi": 649,
+      "listed": 896,
+      "with_mmsi": 651,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -5420,7 +5426,9 @@
         {
           "name": "MSC Gülsün",
           "imo": "9839430",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "372003000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Hailey",
@@ -9337,6 +9345,12 @@
           "name": "MSC SERENA",
           "imo": "1013169",
           "mmsi": "636025511",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC NOA ARIELA",
+          "imo": "9946843",
+          "mmsi": "636022606",
           "via": "aisstream"
         }
       ]
