@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-06 20:41",
+  "updated_uk": "2026-12-06 22:05",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -4113,8 +4113,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 902,
-      "with_mmsi": 657,
+      "listed": 904,
+      "with_mmsi": 659,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -9400,6 +9400,18 @@
           "imo": "9450363",
           "mmsi": "255806170",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC TAMPICO V",
+          "imo": "9317937",
+          "mmsi": "255790000",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC ACE II",
+          "imo": "9309162",
+          "mmsi": "636019697",
+          "via": "aisstream"
         }
       ]
     },
@@ -11531,8 +11543,8 @@
       "source": "Wikidata (CC0), ships with COSCO or OOCL in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Group list includes OOCL. Chartered ships without those prefixes are missing until heard or pasted in.",
-      "listed": 230,
-      "with_mmsi": 184,
+      "listed": 232,
+      "with_mmsi": 186,
       "ships": [
         {
           "name": "Cosco Aden",
@@ -12792,7 +12804,8 @@
         {
           "name": "OOCL BRISBANE",
           "mmsi": "477541100",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9445502"
         },
         {
           "name": "OOCL ABU DHABI",
@@ -12924,6 +12937,18 @@
           "imo": "9945851",
           "mmsi": "477941600",
           "via": "aisstream"
+        },
+        {
+          "name": "OOCL FELIXSTOWE",
+          "imo": "9922512",
+          "mmsi": "477890700",
+          "via": "aisstream"
+        },
+        {
+          "name": "OOCL CHILE",
+          "imo": "1094187",
+          "mmsi": "477309100",
+          "via": "aisstream"
         }
       ]
     },
@@ -12942,7 +12967,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Hapag ships are often named City Express, so a name search finds few of them. Add IMO or MMSI numbers to improve the list.",
       "listed": 26,
-      "with_mmsi": 22,
+      "with_mmsi": 23,
       "ships": [
         {
           "name": "Blue Sapphire",
@@ -13042,9 +13067,11 @@
           "via": "wikidata"
         },
         {
-          "name": "Hapag-Lloyd ship 9543093",
+          "name": "SINGAPORE EXPRESS",
           "imo": "9543093",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "211122000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "SAVANNAH EXPRESS",
@@ -13121,8 +13148,8 @@
       "source": "Wikidata (CC0), ships whose name starts with ONE, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. NYK, MOL and K Line container ships are operated as ONE. Chartered ships without an ONE prefix are missing until heard or pasted in.",
-      "listed": 125,
-      "with_mmsi": 107,
+      "listed": 126,
+      "with_mmsi": 108,
       "ships": [
         {
           "name": "One Apus",
@@ -13827,6 +13854,11 @@
           "name": "ONE XS",
           "mmsi": "256003804",
           "via": "aisstream"
+        },
+        {
+          "name": "ONE AND ONLY",
+          "mmsi": "319173800",
+          "via": "aisstream"
         }
       ]
     },
@@ -13845,8 +13877,8 @@
       "source": "Wikidata (CC0), ships with an EVER / Evergreen name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without an EVER prefix are missing until heard or pasted in.",
-      "listed": 303,
-      "with_mmsi": 248,
+      "listed": 304,
+      "with_mmsi": 249,
       "ships": [
         {
           "name": "Asia Evergreen",
@@ -15618,6 +15650,12 @@
           "imo": "9950973",
           "mmsi": "563240200",
           "via": "aisstream"
+        },
+        {
+          "name": "EVER MILD",
+          "imo": "9935284",
+          "mmsi": "563239900",
+          "via": "aisstream"
         }
       ]
     },
@@ -15635,8 +15673,8 @@
       "source": "Wikidata (CC0), ships with a HYUNDAI or HMM name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without those prefixes are missing until heard or pasted in.",
-      "listed": 120,
-      "with_mmsi": 105,
+      "listed": 121,
+      "with_mmsi": 106,
       "ships": [
         {
           "name": "HMM Algeciras",
@@ -16352,6 +16390,12 @@
         {
           "name": "HMM LE HAVRE",
           "mmsi": "440488000",
+          "via": "aisstream"
+        },
+        {
+          "name": "HMM OCEAN",
+          "imo": "9976587",
+          "mmsi": "636024294",
           "via": "aisstream"
         }
       ]
@@ -17581,7 +17625,7 @@
       "source_date": "2026-11-10",
       "note": "Partial, and this entry is for NYK's non-container fleets (car carriers, bulk, tankers and so on). NYK's boxships are listed under Ocean Network Express (ONE).",
       "listed": 54,
-      "with_mmsi": 42,
+      "with_mmsi": 43,
       "ships": [
         {
           "name": "NYK Altair",
@@ -17876,7 +17920,9 @@
         {
           "name": "NYK Theseus",
           "imo": "9356701",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "431027000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "NYK Triton",
