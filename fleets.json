@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-06 12:09",
+  "updated_uk": "2026-12-06 13:59",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 675,
-      "with_mmsi": 492,
+      "listed": 676,
+      "with_mmsi": 493,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -4085,6 +4085,12 @@
           "imo": "9356115",
           "mmsi": "477552100",
           "via": "aisstream"
+        },
+        {
+          "name": "MAERSK TOKYO",
+          "imo": "1040851",
+          "mmsi": "352006518",
+          "via": "aisstream"
         }
       ]
     },
@@ -4101,8 +4107,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 899,
-      "with_mmsi": 654,
+      "listed": 901,
+      "with_mmsi": 656,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -9370,6 +9376,18 @@
           "imo": "9975600",
           "mmsi": "636025329",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC YANG R",
+          "imo": "9227285",
+          "mmsi": "636021129",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC CAPUCINE R",
+          "imo": "9210086",
+          "mmsi": "636016415",
+          "via": "aisstream"
         }
       ]
     },
@@ -13031,7 +13049,7 @@
           "mmsi": "211123000"
         },
         {
-          "name": "Hapag-Lloyd ship 9943889",
+          "name": "BANGKOK EXPRESS",
           "imo": "9943889",
           "via": "wikidata",
           "mmsi": "211108330",
@@ -13085,8 +13103,8 @@
       "source": "Wikidata (CC0), ships whose name starts with ONE, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. NYK, MOL and K Line container ships are operated as ONE. Chartered ships without an ONE prefix are missing until heard or pasted in.",
-      "listed": 124,
-      "with_mmsi": 106,
+      "listed": 125,
+      "with_mmsi": 107,
       "ships": [
         {
           "name": "One Apus",
@@ -13786,6 +13804,11 @@
           "imo": "9395161",
           "mmsi": "355271000",
           "via": "aisstream"
+        },
+        {
+          "name": "ONE XS",
+          "mmsi": "256003804",
+          "via": "aisstream"
         }
       ]
     },
@@ -13804,8 +13827,8 @@
       "source": "Wikidata (CC0), ships with an EVER / Evergreen name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without an EVER prefix are missing until heard or pasted in.",
-      "listed": 300,
-      "with_mmsi": 245,
+      "listed": 301,
+      "with_mmsi": 246,
       "ships": [
         {
           "name": "Asia Evergreen",
@@ -15560,6 +15583,11 @@
           "imo": "9935428",
           "mmsi": "563268700",
           "via": "aisstream"
+        },
+        {
+          "name": "EVERGREEN",
+          "mmsi": "368342350",
+          "via": "aisstream"
         }
       ]
     },
@@ -15578,7 +15606,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without those prefixes are missing until heard or pasted in.",
       "listed": 120,
-      "with_mmsi": 104,
+      "with_mmsi": 105,
       "ships": [
         {
           "name": "HMM Algeciras",
@@ -15792,7 +15820,9 @@
         {
           "name": "Hyundai Faith",
           "imo": "9347554",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "538007480",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Hyundai Force",
@@ -17141,8 +17171,8 @@
       "source": "Wikidata (CC0), ships with a ZIM name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without a ZIM prefix are missing until heard or pasted in.",
-      "listed": 61,
-      "with_mmsi": 44,
+      "listed": 62,
+      "with_mmsi": 46,
       "ships": [
         {
           "name": "Zim Antwerp",
@@ -17307,7 +17337,9 @@
         {
           "name": "Zim Shekou",
           "imo": "9322322",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "538010796",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "ZIM Shenzhen",
@@ -17494,6 +17526,11 @@
           "name": "ZIM CORAL",
           "imo": "9967964",
           "mmsi": "563291700",
+          "via": "aisstream"
+        },
+        {
+          "name": "ZIM USA",
+          "mmsi": "538012001",
           "via": "aisstream"
         }
       ]
