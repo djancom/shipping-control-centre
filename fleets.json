@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-07 02:39",
+  "updated_uk": "2026-12-07 03:50",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -4119,8 +4119,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 905,
-      "with_mmsi": 661,
+      "listed": 906,
+      "with_mmsi": 662,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -9426,6 +9426,11 @@
           "imo": "9334519",
           "mmsi": "210824000",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC GEMMA",
+          "mmsi": "636022603",
+          "via": "aisstream"
         }
       ]
     },
@@ -9443,8 +9448,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 348,
-      "with_mmsi": 296,
+      "listed": 349,
+      "with_mmsi": 298,
       "ships": [
         {
           "name": "CMA CGM",
@@ -10318,7 +10323,9 @@
         {
           "name": "CMA CGM Parsifal",
           "imo": "9318060",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636018102",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "CMA Cgm Pegasus",
@@ -11538,6 +11545,12 @@
           "imo": "9550307",
           "mmsi": "256127000",
           "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM GALAPAGOS",
+          "imo": "9894997",
+          "mmsi": "228410700",
+          "via": "aisstream"
         }
       ]
     },
@@ -11558,7 +11571,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Group list includes OOCL. Chartered ships without those prefixes are missing until heard or pasted in.",
       "listed": 233,
-      "with_mmsi": 187,
+      "with_mmsi": 188,
       "ships": [
         {
           "name": "Cosco Aden",
@@ -12454,7 +12467,9 @@
         {
           "name": "OOCL Jakarta",
           "imo": "9404883",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "477738800",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "OOCL Japan",
