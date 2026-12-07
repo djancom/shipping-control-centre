@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-06 22:05",
+  "updated_uk": "2026-12-07 02:39",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 677,
-      "with_mmsi": 494,
+      "listed": 678,
+      "with_mmsi": 495,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -4097,6 +4097,12 @@
           "imo": "9622215",
           "mmsi": "219101000",
           "via": "aisstream"
+        },
+        {
+          "name": "EFFIE MAERSK",
+          "imo": "9682978",
+          "mmsi": "219315000",
+          "via": "aisstream"
         }
       ]
     },
@@ -4113,8 +4119,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 904,
-      "with_mmsi": 659,
+      "listed": 905,
+      "with_mmsi": 661,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -5463,7 +5469,9 @@
         {
           "name": "MSC Heidi",
           "imo": "9309473",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "372008000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Himalaya",
@@ -9412,6 +9420,12 @@
           "imo": "9309162",
           "mmsi": "636019697",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC ZAINA III",
+          "imo": "9334519",
+          "mmsi": "210824000",
+          "via": "aisstream"
         }
       ]
     },
@@ -11543,8 +11557,8 @@
       "source": "Wikidata (CC0), ships with COSCO or OOCL in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Group list includes OOCL. Chartered ships without those prefixes are missing until heard or pasted in.",
-      "listed": 232,
-      "with_mmsi": 186,
+      "listed": 233,
+      "with_mmsi": 187,
       "ships": [
         {
           "name": "Cosco Aden",
@@ -12949,6 +12963,12 @@
           "imo": "1094187",
           "mmsi": "477309100",
           "via": "aisstream"
+        },
+        {
+          "name": "COSCO SHIPPING SEINE",
+          "imo": "9731949",
+          "mmsi": "477057100",
+          "via": "aisstream"
         }
       ]
     },
@@ -13149,7 +13169,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. NYK, MOL and K Line container ships are operated as ONE. Chartered ships without an ONE prefix are missing until heard or pasted in.",
       "listed": 126,
-      "with_mmsi": 108,
+      "with_mmsi": 109,
       "ships": [
         {
           "name": "One Apus",
@@ -13207,7 +13227,9 @@
         {
           "name": "One Energy",
           "imo": "9592123",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "209191000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "ONE Focus",
@@ -13877,8 +13899,8 @@
       "source": "Wikidata (CC0), ships with an EVER / Evergreen name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without an EVER prefix are missing until heard or pasted in.",
-      "listed": 304,
-      "with_mmsi": 249,
+      "listed": 305,
+      "with_mmsi": 250,
       "ships": [
         {
           "name": "Asia Evergreen",
@@ -15655,6 +15677,12 @@
           "name": "EVER MILD",
           "imo": "9935284",
           "mmsi": "563239900",
+          "via": "aisstream"
+        },
+        {
+          "name": "EVER LOADING",
+          "imo": "9629081",
+          "mmsi": "235102681",
           "via": "aisstream"
         }
       ]
