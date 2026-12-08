@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-08 15:40",
+  "updated_uk": "2026-12-08 17:15",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -4142,7 +4142,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
       "listed": 914,
-      "with_mmsi": 671,
+      "with_mmsi": 672,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -6305,7 +6305,9 @@
         {
           "name": "MSC Messina",
           "imo": "9074042",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636016066",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Methoni",
