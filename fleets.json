@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-08 03:38",
+  "updated_uk": "2026-12-08 05:30",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -4131,8 +4131,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 910,
-      "with_mmsi": 667,
+      "listed": 911,
+      "with_mmsi": 668,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -9470,6 +9470,12 @@
           "imo": "9289051",
           "mmsi": "636027033",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC ALANYA",
+          "imo": "9785483",
+          "mmsi": "636021123",
+          "via": "aisstream"
         }
       ]
     },
@@ -9487,8 +9493,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 351,
-      "with_mmsi": 302,
+      "listed": 352,
+      "with_mmsi": 303,
       "ships": [
         {
           "name": "CMA CGM",
@@ -11605,6 +11611,12 @@
           "name": "CMA CGM ABU DHABI",
           "imo": "9802499",
           "mmsi": "248729000",
+          "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM TOSCA",
+          "imo": "9299783",
+          "mmsi": "256824000",
           "via": "aisstream"
         }
       ]
@@ -13968,7 +13980,8 @@
         {
           "name": "ONE MANEUVER",
           "mmsi": "431120000",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9475648"
         }
       ]
     },
