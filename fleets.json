@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-08 17:15",
+  "updated_uk": "2026-12-09 01:56",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 681,
-      "with_mmsi": 500,
+      "listed": 683,
+      "with_mmsi": 502,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -3314,7 +3314,8 @@
         {
           "name": "MAERSK VERACRUZ",
           "mmsi": "563158900",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9436173"
         },
         {
           "name": "MAERSK TANJONG",
@@ -4125,6 +4126,18 @@
           "imo": "9273923",
           "mmsi": "563050100",
           "via": "aisstream"
+        },
+        {
+          "name": "MAERSK NORBERG",
+          "imo": "9893852",
+          "mmsi": "636024347",
+          "via": "aisstream"
+        },
+        {
+          "name": "MAERSK BERMUDA",
+          "imo": "9697014",
+          "mmsi": "563096400",
+          "via": "aisstream"
         }
       ]
     },
@@ -4142,7 +4155,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
       "listed": 914,
-      "with_mmsi": 672,
+      "with_mmsi": 675,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -4778,7 +4791,9 @@
         {
           "name": "MSC Canberra",
           "imo": "9102722",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "357455000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Candice",
@@ -5611,7 +5626,9 @@
         {
           "name": "MSC Isabella",
           "imo": "9839272",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636027066",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Ishyka",
@@ -6965,7 +6982,9 @@
         {
           "name": "MSC Shaula",
           "imo": "9036002",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636017346",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Sheila",
@@ -11667,8 +11686,8 @@
       "source": "Wikidata (CC0), ships with COSCO or OOCL in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Group list includes OOCL. Chartered ships without those prefixes are missing until heard or pasted in.",
-      "listed": 234,
-      "with_mmsi": 190,
+      "listed": 235,
+      "with_mmsi": 191,
       "ships": [
         {
           "name": "Cosco Aden",
@@ -13088,6 +13107,12 @@
           "name": "OOCL GRACE",
           "imo": "9986336",
           "mmsi": "477251800",
+          "via": "aisstream"
+        },
+        {
+          "name": "COSCO JIN XIU",
+          "imo": "9872169",
+          "mmsi": "412398000",
           "via": "aisstream"
         }
       ]
@@ -18168,7 +18193,7 @@
       "source_date": "2026-11-10",
       "note": "Partial, and this entry is for MOL's non-container fleets. MOL's boxships are listed under Ocean Network Express (ONE).",
       "listed": 83,
-      "with_mmsi": 47,
+      "with_mmsi": 48,
       "ships": [
         {
           "name": "MOL Advantage",
@@ -18557,7 +18582,9 @@
         {
           "name": "MOL Quintet",
           "imo": "9632038",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "563247000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Mol Sanctity",
