@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-10 05:48",
+  "updated_uk": "2026-12-10 07:13",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 685,
-      "with_mmsi": 506,
+      "listed": 686,
+      "with_mmsi": 507,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -4153,6 +4153,12 @@
           "name": "MAERSK ATLANTA",
           "mmsi": "477272900",
           "via": "aisstream"
+        },
+        {
+          "name": "BERLIN MAERSK",
+          "imo": "9984560",
+          "mmsi": "219708000",
+          "via": "aisstream"
         }
       ]
     },
@@ -4169,8 +4175,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 919,
-      "with_mmsi": 681,
+      "listed": 921,
+      "with_mmsi": 684,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -7361,7 +7367,9 @@
         {
           "name": "MSC Vigo",
           "imo": "9480227",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "218853000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Virgo",
@@ -7925,7 +7933,8 @@
         {
           "name": "MSC ELLEN X",
           "mmsi": "636020729",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9166780"
         },
         {
           "name": "MSC YUXIN",
@@ -9572,6 +9581,18 @@
           "imo": "9946881",
           "mmsi": "636023758",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC ELBA III",
+          "imo": "9328493",
+          "mmsi": "636025296",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC SANDY III",
+          "imo": "9239733",
+          "mmsi": "352898818",
+          "via": "aisstream"
         }
       ]
     },
@@ -9589,8 +9610,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 353,
-      "with_mmsi": 305,
+      "listed": 355,
+      "with_mmsi": 308,
       "ships": [
         {
           "name": "CMA CGM",
@@ -10339,7 +10360,9 @@
         {
           "name": "CMA CGM Mundra",
           "imo": "9767998",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "563281400",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "CMA CGM Murcia",
@@ -11721,6 +11744,17 @@
           "name": "CMA CGM TITUS",
           "mmsi": "249075000",
           "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM MENDELSSOHN",
+          "mmsi": "419002049",
+          "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM AMAZON",
+          "imo": "9706308",
+          "mmsi": "215499000",
+          "via": "aisstream"
         }
       ]
     },
@@ -11741,7 +11775,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Group list includes OOCL. Chartered ships without those prefixes are missing until heard or pasted in.",
       "listed": 236,
-      "with_mmsi": 195,
+      "with_mmsi": 196,
       "ships": [
         {
           "name": "Cosco Aden",
@@ -12016,7 +12050,9 @@
         {
           "name": "COSCO Korea",
           "imo": "9448750",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "563277700",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Cosco Kunlunshan",
@@ -13379,8 +13415,8 @@
       "source": "Wikidata (CC0), ships whose name starts with ONE, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. NYK, MOL and K Line container ships are operated as ONE. Chartered ships without an ONE prefix are missing until heard or pasted in.",
-      "listed": 129,
-      "with_mmsi": 112,
+      "listed": 130,
+      "with_mmsi": 113,
       "ships": [
         {
           "name": "One Apus",
@@ -14107,6 +14143,12 @@
         {
           "name": "ONE FORCE",
           "mmsi": "538072342",
+          "via": "aisstream"
+        },
+        {
+          "name": "ONE FRONTIER",
+          "imo": "9934383",
+          "mmsi": "563290700",
           "via": "aisstream"
         }
       ]
