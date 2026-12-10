@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-09 17:25",
+  "updated_uk": "2026-12-10 05:48",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 684,
-      "with_mmsi": 504,
+      "listed": 685,
+      "with_mmsi": 506,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -2053,7 +2053,9 @@
         {
           "name": "Maersk Nomad",
           "imo": "9424778",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "219027979",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Maersk Norddal",
@@ -4146,6 +4148,11 @@
           "imo": "9699189",
           "mmsi": "338133000",
           "via": "aisstream"
+        },
+        {
+          "name": "MAERSK ATLANTA",
+          "mmsi": "477272900",
+          "via": "aisstream"
         }
       ]
     },
@@ -4163,7 +4170,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
       "listed": 919,
-      "with_mmsi": 680,
+      "with_mmsi": 681,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -6669,7 +6676,9 @@
         {
           "name": "MSC Positano",
           "imo": "9154191",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636018319",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Pratiti",
@@ -9580,8 +9589,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 352,
-      "with_mmsi": 304,
+      "listed": 353,
+      "with_mmsi": 305,
       "ships": [
         {
           "name": "CMA CGM",
@@ -11707,6 +11716,11 @@
           "imo": "9299783",
           "mmsi": "256824000",
           "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM TITUS",
+          "mmsi": "249075000",
+          "via": "aisstream"
         }
       ]
     },
@@ -11726,8 +11740,8 @@
       "source": "Wikidata (CC0), ships with COSCO or OOCL in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Group list includes OOCL. Chartered ships without those prefixes are missing until heard or pasted in.",
-      "listed": 235,
-      "with_mmsi": 194,
+      "listed": 236,
+      "with_mmsi": 195,
       "ships": [
         {
           "name": "Cosco Aden",
@@ -13159,6 +13173,12 @@
           "name": "COSCO JIN XIU",
           "imo": "9872169",
           "mmsi": "412398000",
+          "via": "aisstream"
+        },
+        {
+          "name": "OOCL ECUADOR",
+          "imo": "1094163",
+          "mmsi": "477298800",
           "via": "aisstream"
         }
       ]
@@ -16686,8 +16706,8 @@
       "source": "Wikidata (CC0), ships whose name starts with YM, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without a YM prefix are missing until heard or pasted in.",
-      "listed": 136,
-      "with_mmsi": 107,
+      "listed": 137,
+      "with_mmsi": 109,
       "ships": [
         {
           "name": "YM Advance",
@@ -17054,7 +17074,9 @@
         {
           "name": "YM Mutuality",
           "imo": "9455870",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636014996",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "YM Navigator",
@@ -17499,6 +17521,12 @@
         {
           "name": "YM TRUST",
           "mmsi": "563141200",
+          "via": "aisstream"
+        },
+        {
+          "name": "YM WAYFINDER",
+          "imo": "1019802",
+          "mmsi": "563333300",
           "via": "aisstream"
         }
       ]
