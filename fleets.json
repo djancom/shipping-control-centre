@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-11 12:10",
+  "updated_uk": "2026-12-11 15:53",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 687,
-      "with_mmsi": 509,
+      "listed": 688,
+      "with_mmsi": 511,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -2500,7 +2500,9 @@
         {
           "name": "Maersk Surabaya",
           "imo": "9330068",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "210649000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Maersk Sydney",
@@ -4167,6 +4169,11 @@
           "imo": "9964510",
           "mmsi": "352004744",
           "via": "aisstream"
+        },
+        {
+          "name": "MAERSK BULAN",
+          "mmsi": "563455000",
+          "via": "aisstream"
         }
       ]
     },
@@ -4183,8 +4190,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 924,
-      "with_mmsi": 688,
+      "listed": 925,
+      "with_mmsi": 689,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -9621,6 +9628,12 @@
           "imo": "9465095",
           "mmsi": "255806169",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC GUARD V",
+          "imo": "9348455",
+          "mmsi": "636024966",
+          "via": "aisstream"
         }
       ]
     },
@@ -11816,7 +11829,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Group list includes OOCL. Chartered ships without those prefixes are missing until heard or pasted in.",
       "listed": 238,
-      "with_mmsi": 199,
+      "with_mmsi": 200,
       "ships": [
         {
           "name": "Cosco Aden",
@@ -12310,7 +12323,9 @@
         {
           "name": "COSCO Shipping Libra",
           "imo": "9783538",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "477172700",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Cosco Shipping Nebula",
@@ -16063,8 +16078,8 @@
       "source": "Wikidata (CC0), ships with a HYUNDAI or HMM name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without those prefixes are missing until heard or pasted in.",
-      "listed": 122,
-      "with_mmsi": 108,
+      "listed": 123,
+      "with_mmsi": 109,
       "ships": [
         {
           "name": "HMM Algeciras",
@@ -16795,6 +16810,12 @@
           "imo": "9998494",
           "mmsi": "352006029",
           "via": "aisstream"
+        },
+        {
+          "name": "HMM GARNET",
+          "imo": "9944455",
+          "mmsi": "636023650",
+          "via": "aisstream"
         }
       ]
     },
@@ -16813,8 +16834,8 @@
       "source": "Wikidata (CC0), ships whose name starts with YM, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without a YM prefix are missing until heard or pasted in.",
-      "listed": 138,
-      "with_mmsi": 111,
+      "listed": 139,
+      "with_mmsi": 112,
       "ships": [
         {
           "name": "YM Advance",
@@ -17643,6 +17664,12 @@
           "imo": "9864590",
           "mmsi": "563234400",
           "via": "aisstream"
+        },
+        {
+          "name": "YM CENTENNIAL",
+          "imo": "1027055",
+          "mmsi": "538012214",
+          "via": "aisstream"
         }
       ]
     },
@@ -17660,8 +17687,8 @@
       "source": "Wikidata (CC0), ships with a ZIM name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without a ZIM prefix are missing until heard or pasted in.",
-      "listed": 64,
-      "with_mmsi": 49,
+      "listed": 65,
+      "with_mmsi": 50,
       "ships": [
         {
           "name": "Zim Antwerp",
@@ -18034,6 +18061,12 @@
           "name": "ZIM SAMMY OFER",
           "imo": "9931094",
           "mmsi": "563293600",
+          "via": "aisstream"
+        },
+        {
+          "name": "ZIM MOUNT ELBRUS",
+          "imo": "9932529",
+          "mmsi": "563292500",
           "via": "aisstream"
         }
       ]
