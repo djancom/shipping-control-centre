@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-10 23:03",
+  "updated_uk": "2026-12-11 00:46",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -4183,8 +4183,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 923,
-      "with_mmsi": 686,
+      "listed": 924,
+      "with_mmsi": 688,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -6292,7 +6292,9 @@
         {
           "name": "MSC Maureen",
           "imo": "9251717",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "355216000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Maxine",
@@ -9613,6 +9615,12 @@
           "imo": "9964194",
           "mmsi": "636023679",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC JAVELIN IX",
+          "imo": "9465095",
+          "mmsi": "255806169",
+          "via": "aisstream"
         }
       ]
     },
@@ -9630,8 +9638,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 356,
-      "with_mmsi": 309,
+      "listed": 357,
+      "with_mmsi": 310,
       "ships": [
         {
           "name": "CMA CGM",
@@ -11782,6 +11790,12 @@
           "imo": "9977751",
           "mmsi": "228479800",
           "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM KRYPTON",
+          "imo": "9996733",
+          "mmsi": "249842000",
+          "via": "aisstream"
         }
       ]
     },
@@ -11802,7 +11816,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Group list includes OOCL. Chartered ships without those prefixes are missing until heard or pasted in.",
       "listed": 237,
-      "with_mmsi": 197,
+      "with_mmsi": 198,
       "ships": [
         {
           "name": "Cosco Aden",
@@ -12072,7 +12086,9 @@
         {
           "name": "COSCO Kobe",
           "imo": "9380403",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636021392",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "COSCO Korea",
@@ -16787,8 +16803,8 @@
       "source": "Wikidata (CC0), ships whose name starts with YM, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without a YM prefix are missing until heard or pasted in.",
-      "listed": 137,
-      "with_mmsi": 110,
+      "listed": 138,
+      "with_mmsi": 111,
       "ships": [
         {
           "name": "YM Advance",
@@ -17610,6 +17626,12 @@
           "name": "YM WAYFINDER",
           "imo": "1019802",
           "mmsi": "563333300",
+          "via": "aisstream"
+        },
+        {
+          "name": "YM CONTINUITY",
+          "imo": "9864590",
+          "mmsi": "563234400",
           "via": "aisstream"
         }
       ]
