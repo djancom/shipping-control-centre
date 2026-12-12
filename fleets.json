@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-12 05:58",
+  "updated_uk": "2026-12-12 08:35",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 689,
-      "with_mmsi": 512,
+      "listed": 690,
+      "with_mmsi": 513,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -3901,7 +3901,8 @@
         {
           "name": "MAERSK CANYON",
           "mmsi": "232043372",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9924235"
         },
         {
           "name": "ADRIAN MAERSK",
@@ -4181,6 +4182,12 @@
           "imo": "9362401",
           "mmsi": "563148200",
           "via": "aisstream"
+        },
+        {
+          "name": "MAERSK TIMARU",
+          "imo": "9718076",
+          "mmsi": "566833000",
+          "via": "aisstream"
         }
       ]
     },
@@ -4197,8 +4204,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 926,
-      "with_mmsi": 691,
+      "listed": 927,
+      "with_mmsi": 692,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -8978,7 +8985,8 @@
         {
           "name": "MSC VANCOUVER",
           "mmsi": "636020499",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9285691"
         },
         {
           "name": "MSC NILA II",
@@ -9649,6 +9657,11 @@
           "imo": "9466972",
           "mmsi": "255806039",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC STELLA M X",
+          "mmsi": "636026395",
+          "via": "aisstream"
         }
       ]
     },
@@ -9666,8 +9679,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 359,
-      "with_mmsi": 312,
+      "listed": 360,
+      "with_mmsi": 313,
       "ships": [
         {
           "name": "CMA CGM",
@@ -11835,6 +11848,12 @@
           "name": "CMA CGM BIG SUR",
           "mmsi": "228459900",
           "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM MAPUTO",
+          "imo": "9491628",
+          "mmsi": "229786000",
+          "via": "aisstream"
         }
       ]
     },
@@ -11855,7 +11874,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Group list includes OOCL. Chartered ships without those prefixes are missing until heard or pasted in.",
       "listed": 238,
-      "with_mmsi": 201,
+      "with_mmsi": 202,
       "ships": [
         {
           "name": "Cosco Aden",
@@ -12594,7 +12613,9 @@
         {
           "name": "OOCL Bangkok",
           "imo": "9627978",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "477220200",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "OOCL Beijing",
@@ -13512,8 +13533,8 @@
       "source": "Wikidata (CC0), ships whose name starts with ONE, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. NYK, MOL and K Line container ships are operated as ONE. Chartered ships without an ONE prefix are missing until heard or pasted in.",
-      "listed": 132,
-      "with_mmsi": 115,
+      "listed": 133,
+      "with_mmsi": 116,
       "ships": [
         {
           "name": "One Apus",
@@ -14257,6 +14278,11 @@
           "name": "ONE DAY",
           "imo": "9363261",
           "mmsi": "544209120",
+          "via": "aisstream"
+        },
+        {
+          "name": "ONE SHOT",
+          "mmsi": "368234360",
           "via": "aisstream"
         }
       ]
@@ -16113,7 +16139,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without those prefixes are missing until heard or pasted in.",
       "listed": 123,
-      "with_mmsi": 109,
+      "with_mmsi": 110,
       "ships": [
         {
           "name": "HMM Algeciras",
@@ -16170,7 +16196,9 @@
         {
           "name": "HMM Nuri",
           "imo": "9869162",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "440698000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "HMM Oslo",
