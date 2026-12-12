@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-11 15:53",
+  "updated_uk": "2026-12-12 05:58",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 688,
-      "with_mmsi": 511,
+      "listed": 689,
+      "with_mmsi": 512,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -4173,6 +4173,13 @@
         {
           "name": "MAERSK BULAN",
           "mmsi": "563455000",
+          "via": "aisstream",
+          "imo": "9355343"
+        },
+        {
+          "name": "MAERSK WILLEMSTADT",
+          "imo": "9362401",
+          "mmsi": "563148200",
           "via": "aisstream"
         }
       ]
@@ -4190,8 +4197,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 925,
-      "with_mmsi": 689,
+      "listed": 926,
+      "with_mmsi": 691,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -5091,7 +5098,9 @@
         {
           "name": "MSC Darwin VI",
           "imo": "9200689",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636021993",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Deila",
@@ -9634,6 +9643,12 @@
           "imo": "9348455",
           "mmsi": "636024966",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC JAGUAR IX",
+          "imo": "9466972",
+          "mmsi": "255806039",
+          "via": "aisstream"
         }
       ]
     },
@@ -9651,8 +9666,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 357,
-      "with_mmsi": 310,
+      "listed": 359,
+      "with_mmsi": 312,
       "ships": [
         {
           "name": "CMA CGM",
@@ -11809,6 +11824,17 @@
           "imo": "9996733",
           "mmsi": "249842000",
           "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM MONTREAL",
+          "imo": "9363417",
+          "mmsi": "229846000",
+          "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM BIG SUR",
+          "mmsi": "228459900",
+          "via": "aisstream"
         }
       ]
     },
@@ -11829,7 +11855,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Group list includes OOCL. Chartered ships without those prefixes are missing until heard or pasted in.",
       "listed": 238,
-      "with_mmsi": 200,
+      "with_mmsi": 201,
       "ships": [
         {
           "name": "Cosco Aden",
@@ -12009,7 +12035,9 @@
         {
           "name": "COSCO Hamburg",
           "imo": "9221085",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "235068051",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Cosco Harmony",
@@ -13484,8 +13512,8 @@
       "source": "Wikidata (CC0), ships whose name starts with ONE, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. NYK, MOL and K Line container ships are operated as ONE. Chartered ships without an ONE prefix are missing until heard or pasted in.",
-      "listed": 131,
-      "with_mmsi": 114,
+      "listed": 132,
+      "with_mmsi": 115,
       "ships": [
         {
           "name": "One Apus",
@@ -14223,6 +14251,12 @@
         {
           "name": "ONE FISH TWO FISH",
           "mmsi": "338396764",
+          "via": "aisstream"
+        },
+        {
+          "name": "ONE DAY",
+          "imo": "9363261",
+          "mmsi": "544209120",
           "via": "aisstream"
         }
       ]
