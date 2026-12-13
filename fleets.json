@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-13 00:36",
+  "updated_uk": "2026-12-13 10:06",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 690,
-      "with_mmsi": 514,
+      "listed": 691,
+      "with_mmsi": 515,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -4190,6 +4190,12 @@
           "imo": "9718076",
           "mmsi": "566833000",
           "via": "aisstream"
+        },
+        {
+          "name": "MAERSK NACALA",
+          "imo": "9459424",
+          "mmsi": "563135700",
+          "via": "aisstream"
         }
       ]
     },
@@ -4206,8 +4212,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 929,
-      "with_mmsi": 694,
+      "listed": 932,
+      "with_mmsi": 698,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -7335,7 +7341,9 @@
         {
           "name": "MSC Valeria",
           "imo": "9461439",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "370341000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Vancouver",
@@ -9676,6 +9684,24 @@
           "imo": "9219379",
           "mmsi": "636023491",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC ELMA",
+          "mmsi": "255805866",
+          "via": "aisstream",
+          "imo": "9735218"
+        },
+        {
+          "name": "MSC COTE D'IVOIRE",
+          "imo": "9974474",
+          "mmsi": "636024506",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC SAMIA",
+          "imo": "1016707",
+          "mmsi": "636025654",
+          "via": "aisstream"
         }
       ]
     },
@@ -9693,8 +9719,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 361,
-      "with_mmsi": 314,
+      "listed": 362,
+      "with_mmsi": 316,
       "ships": [
         {
           "name": "CMA CGM",
@@ -9869,7 +9895,9 @@
         {
           "name": "CMA CGM Blue Whale",
           "imo": "9317963",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "215175000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "CMA CGM Bougainville",
@@ -11874,6 +11902,12 @@
           "name": "CMA CGM GULF EXPRESS",
           "imo": "9239874",
           "mmsi": "256510000",
+          "via": "aisstream"
+        },
+        {
+          "name": "CMACGM POINTE PERCEE",
+          "imo": "9975258",
+          "mmsi": "256951000",
           "via": "aisstream"
         }
       ]
