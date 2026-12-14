@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-14 17:40",
+  "updated_uk": "2026-12-14 23:32",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 694,
-      "with_mmsi": 518,
+      "listed": 698,
+      "with_mmsi": 522,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -4212,6 +4212,28 @@
           "imo": "9786097",
           "mmsi": "636020928",
           "via": "aisstream"
+        },
+        {
+          "name": "MAERSK ELBA",
+          "mmsi": "219198000",
+          "via": "aisstream"
+        },
+        {
+          "name": "LICA MAERSK",
+          "mmsi": "477714300",
+          "via": "aisstream"
+        },
+        {
+          "name": "MAERSK FUKUOKA",
+          "imo": "9991147",
+          "mmsi": "352004646",
+          "via": "aisstream"
+        },
+        {
+          "name": "HELENE MAERSK",
+          "imo": "9389514",
+          "mmsi": "219852000",
+          "via": "aisstream"
         }
       ]
     },
@@ -4228,8 +4250,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 938,
-      "with_mmsi": 704,
+      "listed": 940,
+      "with_mmsi": 706,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -9754,6 +9776,18 @@
           "imo": "9275397",
           "mmsi": "636015233",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC MATERA VI",
+          "imo": "9189354",
+          "mmsi": "636016979",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC MARIANNA D XVI",
+          "imo": "9947160",
+          "mmsi": "636026796",
+          "via": "aisstream"
         }
       ]
     },
@@ -9772,7 +9806,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
       "listed": 364,
-      "with_mmsi": 320,
+      "with_mmsi": 321,
       "ships": [
         {
           "name": "CMA CGM",
@@ -10675,7 +10709,9 @@
         {
           "name": "CMA CGM Pemba",
           "imo": "9374442",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "229956000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "CMA CGM Platon",
@@ -11996,8 +12032,8 @@
       "source": "Wikidata (CC0), ships with COSCO or OOCL in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Group list includes OOCL. Chartered ships without those prefixes are missing until heard or pasted in.",
-      "listed": 238,
-      "with_mmsi": 203,
+      "listed": 239,
+      "with_mmsi": 205,
       "ships": [
         {
           "name": "Cosco Aden",
@@ -12964,7 +13000,9 @@
         {
           "name": "OOCL London",
           "imo": "9417268",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "477738500",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "OOCL Long Beach",
@@ -13458,6 +13496,12 @@
         {
           "name": "COSCO PRINCE RUPERT",
           "mmsi": "563278100",
+          "via": "aisstream"
+        },
+        {
+          "name": "COSCO CARNATION",
+          "imo": "9945904",
+          "mmsi": "477145900",
           "via": "aisstream"
         }
       ]
