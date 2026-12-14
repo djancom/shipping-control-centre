@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-14 05:25",
+  "updated_uk": "2026-12-14 17:40",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -4228,8 +4228,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 936,
-      "with_mmsi": 702,
+      "listed": 938,
+      "with_mmsi": 704,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -9742,6 +9742,18 @@
           "imo": "9196838",
           "mmsi": "636018964",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC MONICA III",
+          "imo": "9060649",
+          "mmsi": "636026992",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC MANYA",
+          "imo": "9275397",
+          "mmsi": "636015233",
+          "via": "aisstream"
         }
       ]
     },
@@ -9759,8 +9771,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 363,
-      "with_mmsi": 318,
+      "listed": 364,
+      "with_mmsi": 320,
       "ships": [
         {
           "name": "CMA CGM",
@@ -10104,7 +10116,9 @@
         {
           "name": "CMA CGM Estelle",
           "imo": "9729116",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "248649000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "CMA CGM Figaro",
@@ -11956,6 +11970,12 @@
           "name": "CMA CGM SAIGON",
           "imo": "9357547",
           "mmsi": "229480000",
+          "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM BELEM",
+          "imo": "9938286",
+          "mmsi": "256909000",
           "via": "aisstream"
         }
       ]
@@ -14414,8 +14434,8 @@
       "source": "Wikidata (CC0), ships with an EVER / Evergreen name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without an EVER prefix are missing until heard or pasted in.",
-      "listed": 311,
-      "with_mmsi": 258,
+      "listed": 313,
+      "with_mmsi": 261,
       "ships": [
         {
           "name": "Asia Evergreen",
@@ -15062,7 +15082,9 @@
         {
           "name": "Ever Leading",
           "imo": "9595462",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "235093619",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Ever Learned",
@@ -16237,6 +16259,18 @@
         {
           "name": "EVER AFTER",
           "mmsi": "368114640",
+          "via": "aisstream"
+        },
+        {
+          "name": "EVER EDIFY",
+          "imo": "1025277",
+          "mmsi": "563347100",
+          "via": "aisstream"
+        },
+        {
+          "name": "EVER MEED",
+          "imo": "9935258",
+          "mmsi": "563229300",
           "via": "aisstream"
         }
       ]
