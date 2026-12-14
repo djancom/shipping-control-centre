@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-14 02:02",
+  "updated_uk": "2026-12-14 05:25",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -4228,8 +4228,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 933,
-      "with_mmsi": 699,
+      "listed": 936,
+      "with_mmsi": 702,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -9724,6 +9724,24 @@
           "imo": "9225249",
           "mmsi": "636021858",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC CHULAI III",
+          "imo": "9305013",
+          "mmsi": "636027031",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC CLEMENTINA F",
+          "imo": "9301550",
+          "mmsi": "636017605",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC YORK VII",
+          "imo": "9196838",
+          "mmsi": "636018964",
+          "via": "aisstream"
         }
       ]
     },
@@ -9741,8 +9759,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 362,
-      "with_mmsi": 316,
+      "listed": 363,
+      "with_mmsi": 318,
       "ships": [
         {
           "name": "CMA CGM",
@@ -9997,7 +10015,9 @@
         {
           "name": "CMA CGM Chennai",
           "imo": "9778129",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "563287700",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "CMA CGM Chopin",
@@ -11930,6 +11950,12 @@
           "name": "CMACGM POINTE PERCEE",
           "imo": "9975258",
           "mmsi": "256951000",
+          "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM SAIGON",
+          "imo": "9357547",
+          "mmsi": "229480000",
           "via": "aisstream"
         }
       ]
@@ -18597,7 +18623,7 @@
       "source_date": "2026-11-10",
       "note": "Partial, and this entry is for MOL's non-container fleets. MOL's boxships are listed under Ocean Network Express (ONE).",
       "listed": 83,
-      "with_mmsi": 48,
+      "with_mmsi": 49,
       "ships": [
         {
           "name": "MOL Advantage",
@@ -18963,7 +18989,9 @@
         {
           "name": "MOL Prestige",
           "imo": "9321029",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "538009830",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MOL Pride",
