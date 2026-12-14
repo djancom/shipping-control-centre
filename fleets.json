@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-13 13:56",
+  "updated_uk": "2026-12-14 02:02",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 692,
-      "with_mmsi": 516,
+      "listed": 694,
+      "with_mmsi": 518,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -4200,6 +4200,17 @@
         {
           "name": "MAERSK NACKA",
           "mmsi": "636024346",
+          "via": "aisstream"
+        },
+        {
+          "name": "MAERSK LAGUNA",
+          "mmsi": "219515000",
+          "via": "aisstream"
+        },
+        {
+          "name": "MAERSK PANGANI",
+          "imo": "9786097",
+          "mmsi": "636020928",
           "via": "aisstream"
         }
       ]
@@ -11940,7 +11951,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Group list includes OOCL. Chartered ships without those prefixes are missing until heard or pasted in.",
       "listed": 238,
-      "with_mmsi": 202,
+      "with_mmsi": 203,
       "ships": [
         {
           "name": "Cosco Aden",
@@ -12043,7 +12054,9 @@
         {
           "name": "COSCO Europe",
           "imo": "9345415",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "354886000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Cosco Excellence",
@@ -18228,7 +18241,7 @@
       "source_date": "2026-11-10",
       "note": "Partial, and this entry is for NYK's non-container fleets (car carriers, bulk, tankers and so on). NYK's boxships are listed under Ocean Network Express (ONE).",
       "listed": 54,
-      "with_mmsi": 44,
+      "with_mmsi": 45,
       "ships": [
         {
           "name": "NYK Altair",
@@ -18289,7 +18302,9 @@
         {
           "name": "NYK Daedalus",
           "imo": "9337614",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "319200700",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Nyk Daniella",
