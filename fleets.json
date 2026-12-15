@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-15 14:07",
+  "updated_uk": "2026-12-15 17:05",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 699,
-      "with_mmsi": 523,
+      "listed": 700,
+      "with_mmsi": 525,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -3170,7 +3170,9 @@
         {
           "name": "Susan Maersk",
           "imo": "9120853",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636021408",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Svendborg Mærsk",
@@ -4241,6 +4243,12 @@
           "mmsi": "219878000",
           "via": "aisstream",
           "imo": "9624287"
+        },
+        {
+          "name": "ASTRID MAERSK",
+          "imo": "9948750",
+          "mmsi": "219608000",
+          "via": "aisstream"
         }
       ]
     },
@@ -4257,8 +4265,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 942,
-      "with_mmsi": 708,
+      "listed": 944,
+      "with_mmsi": 711,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -6882,7 +6890,9 @@
         {
           "name": "MSC Rifaya",
           "imo": "9767388",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636017685",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Rita",
@@ -9806,6 +9816,17 @@
           "name": "MSC SPLENDIDA T/B 24",
           "mmsi": "983570024",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC SPLENDIDA T/B 28",
+          "mmsi": "983570028",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC LORENZA",
+          "imo": "9962598",
+          "mmsi": "636023379",
+          "via": "aisstream"
         }
       ]
     },
@@ -9823,8 +9844,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 365,
-      "with_mmsi": 322,
+      "listed": 366,
+      "with_mmsi": 323,
       "ships": [
         {
           "name": "CMA CGM",
@@ -12037,6 +12058,12 @@
           "imo": "1028047",
           "mmsi": "228499800",
           "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM ARCTIC",
+          "mmsi": "229778000",
+          "via": "aisstream",
+          "imo": "9867841"
         }
       ]
     },
@@ -14503,8 +14530,8 @@
       "source": "Wikidata (CC0), ships with an EVER / Evergreen name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without an EVER prefix are missing until heard or pasted in.",
-      "listed": 314,
-      "with_mmsi": 262,
+      "listed": 315,
+      "with_mmsi": 263,
       "ships": [
         {
           "name": "Asia Evergreen",
@@ -16346,6 +16373,12 @@
           "name": "EVER WIN",
           "imo": "9950806",
           "mmsi": "563232900",
+          "via": "aisstream"
+        },
+        {
+          "name": "EVER VIVE",
+          "imo": "9950997",
+          "mmsi": "563250400",
           "via": "aisstream"
         }
       ]
