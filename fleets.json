@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-16 07:02",
+  "updated_uk": "2026-12-16 08:10",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -4272,8 +4272,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 946,
-      "with_mmsi": 714,
+      "listed": 947,
+      "with_mmsi": 715,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -9848,6 +9848,12 @@
           "imo": "9147227",
           "mmsi": "373314000",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC JULIETTE",
+          "imo": "9946893",
+          "mmsi": "636023757",
+          "via": "aisstream"
         }
       ]
     },
@@ -9865,8 +9871,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 367,
-      "with_mmsi": 324,
+      "listed": 368,
+      "with_mmsi": 325,
       "ships": [
         {
           "name": "CMA CGM",
@@ -12091,6 +12097,12 @@
           "imo": "9224518",
           "mmsi": "232069641",
           "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM DIGNITY",
+          "imo": "9897779",
+          "mmsi": "229463000",
+          "via": "aisstream"
         }
       ]
     },
@@ -12110,8 +12122,8 @@
       "source": "Wikidata (CC0), ships with COSCO or OOCL in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Group list includes OOCL. Chartered ships without those prefixes are missing until heard or pasted in.",
-      "listed": 239,
-      "with_mmsi": 205,
+      "listed": 240,
+      "with_mmsi": 206,
       "ships": [
         {
           "name": "Cosco Aden",
@@ -13582,6 +13594,12 @@
           "imo": "9945904",
           "mmsi": "477145900",
           "via": "aisstream"
+        },
+        {
+          "name": "OOCL VIOLET",
+          "imo": "9949778",
+          "mmsi": "477128700",
+          "via": "aisstream"
         }
       ]
     },
@@ -13781,8 +13799,8 @@
       "source": "Wikidata (CC0), ships whose name starts with ONE, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. NYK, MOL and K Line container ships are operated as ONE. Chartered ships without an ONE prefix are missing until heard or pasted in.",
-      "listed": 135,
-      "with_mmsi": 119,
+      "listed": 137,
+      "with_mmsi": 121,
       "ships": [
         {
           "name": "One Apus",
@@ -14543,6 +14561,17 @@
         {
           "name": "ONE NET",
           "mmsi": "338224072",
+          "via": "aisstream"
+        },
+        {
+          "name": "ONE FRIENDSHIP",
+          "imo": "9934369",
+          "mmsi": "563290600",
+          "via": "aisstream"
+        },
+        {
+          "name": "ONE LOVE",
+          "mmsi": "533132521",
           "via": "aisstream"
         }
       ]
@@ -18042,8 +18071,8 @@
       "source": "Wikidata (CC0), ships with a ZIM name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without a ZIM prefix are missing until heard or pasted in.",
-      "listed": 66,
-      "with_mmsi": 52,
+      "listed": 67,
+      "with_mmsi": 53,
       "ships": [
         {
           "name": "Zim Antwerp",
@@ -18430,6 +18459,12 @@
           "name": "ZIM TOPAZ",
           "imo": "9968023",
           "mmsi": "563293900",
+          "via": "aisstream"
+        },
+        {
+          "name": "ZIM ALBATROSS",
+          "imo": "9960540",
+          "mmsi": "636024654",
           "via": "aisstream"
         }
       ]
