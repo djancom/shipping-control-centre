@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-17 00:19",
+  "updated_uk": "2026-12-17 01:10",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -4291,8 +4291,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 949,
-      "with_mmsi": 717,
+      "listed": 951,
+      "with_mmsi": 720,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -7520,7 +7520,9 @@
         {
           "name": "MSC Vittoria",
           "imo": "9299551",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "372051000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Viviana",
@@ -9885,6 +9887,17 @@
           "imo": "9516739",
           "mmsi": "636018769",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC RAYA",
+          "mmsi": "636022103",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC THAIS",
+          "imo": "9957347",
+          "mmsi": "636023562",
+          "via": "aisstream"
         }
       ]
     },
@@ -12049,7 +12062,8 @@
         {
           "name": "CMA CGM MENDELSSOHN",
           "mmsi": "419002049",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9449106"
         },
         {
           "name": "CMA CGM AMAZON",
@@ -14639,8 +14653,8 @@
       "source": "Wikidata (CC0), ships with an EVER / Evergreen name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without an EVER prefix are missing until heard or pasted in.",
-      "listed": 315,
-      "with_mmsi": 263,
+      "listed": 316,
+      "with_mmsi": 264,
       "ships": [
         {
           "name": "Asia Evergreen",
@@ -16489,6 +16503,11 @@
           "name": "EVER VIVE",
           "imo": "9950997",
           "mmsi": "563250400",
+          "via": "aisstream"
+        },
+        {
+          "name": "EVER VANTAGE",
+          "mmsi": "538012736",
           "via": "aisstream"
         }
       ]
@@ -18525,7 +18544,8 @@
         {
           "name": "ZIM THAILAND",
           "mmsi": "567609000",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9936513"
         }
       ]
     },
