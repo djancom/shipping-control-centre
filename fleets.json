@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-17 07:49",
+  "updated_uk": "2026-12-17 13:25",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -4298,8 +4298,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 951,
-      "with_mmsi": 720,
+      "listed": 954,
+      "with_mmsi": 724,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -4807,7 +4807,9 @@
         {
           "name": "MSC Bengal",
           "imo": "9318058",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636020494",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Beryl",
@@ -9905,6 +9907,24 @@
           "imo": "9957347",
           "mmsi": "636023562",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC ANCONA III",
+          "imo": "9259379",
+          "mmsi": "636023157",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC SIMONA",
+          "imo": "9962615",
+          "mmsi": "636024187",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC VERONA",
+          "imo": "9987287",
+          "mmsi": "636024514",
+          "via": "aisstream"
         }
       ]
     },
@@ -9923,7 +9943,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
       "listed": 370,
-      "with_mmsi": 328,
+      "with_mmsi": 329,
       "ships": [
         {
           "name": "CMA CGM",
@@ -10435,7 +10455,9 @@
         {
           "name": "CMA CGM Jean Gabriel",
           "imo": "9729128",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "248703000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "CMA CGM Jean Mermoz",
@@ -17116,7 +17138,8 @@
         {
           "name": "HYUNDAI BUSAN",
           "mmsi": "212350000",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9305659"
         },
         {
           "name": "HYUNDAI GRACE",
