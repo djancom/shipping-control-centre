@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-17 01:10",
+  "updated_uk": "2026-12-17 06:13",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 704,
-      "with_mmsi": 530,
+      "listed": 705,
+      "with_mmsi": 531,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -4274,6 +4274,12 @@
           "name": "MAERSK VIGO",
           "imo": "9401697",
           "mmsi": "419002072",
+          "via": "aisstream"
+        },
+        {
+          "name": "MAERSK HURON",
+          "imo": "1029364",
+          "mmsi": "338615000",
           "via": "aisstream"
         }
       ]
@@ -9916,7 +9922,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
       "listed": 369,
-      "with_mmsi": 326,
+      "with_mmsi": 327,
       "ships": [
         {
           "name": "CMA CGM",
@@ -10368,7 +10374,9 @@
         {
           "name": "CMA CGM Hydra",
           "imo": "9356309",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "311000921",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "CMA CGM Impala",
