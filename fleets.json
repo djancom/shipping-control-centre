@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-17 13:25",
+  "updated_uk": "2026-12-17 15:25",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 705,
-      "with_mmsi": 531,
+      "listed": 706,
+      "with_mmsi": 532,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -4282,6 +4282,12 @@
           "imo": "1029364",
           "mmsi": "338615000",
           "via": "aisstream"
+        },
+        {
+          "name": "MAERSK CURACAO",
+          "imo": "9786205",
+          "mmsi": "219377000",
+          "via": "aisstream"
         }
       ]
     },
@@ -4298,8 +4304,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 954,
-      "with_mmsi": 724,
+      "listed": 956,
+      "with_mmsi": 726,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -9924,6 +9930,18 @@
           "name": "MSC VERONA",
           "imo": "9987287",
           "mmsi": "636024514",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC MIGSAN",
+          "imo": "1016721",
+          "mmsi": "636026002",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC BANJUL IV",
+          "imo": "9253296",
+          "mmsi": "636023658",
           "via": "aisstream"
         }
       ]
@@ -16545,7 +16563,8 @@
         {
           "name": "EVER VANTAGE",
           "mmsi": "538012736",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9449314"
         }
       ]
     },
@@ -18963,7 +18982,7 @@
       "source_date": "2026-11-10",
       "note": "Partial, and this entry is for MOL's non-container fleets. MOL's boxships are listed under Ocean Network Express (ONE).",
       "listed": 83,
-      "with_mmsi": 50,
+      "with_mmsi": 51,
       "ships": [
         {
           "name": "MOL Advantage",
@@ -19132,7 +19151,9 @@
         {
           "name": "MOL FSRU Challenger",
           "imo": "9713105",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "311000505",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MOL Garland",
