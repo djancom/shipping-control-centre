@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-17 06:13",
+  "updated_uk": "2026-12-17 07:49",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -4268,7 +4268,8 @@
         {
           "name": "MAERSK CAP JERVIS",
           "mmsi": "563052700",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9484572"
         },
         {
           "name": "MAERSK VIGO",
@@ -9921,8 +9922,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 369,
-      "with_mmsi": 327,
+      "listed": 370,
+      "with_mmsi": 328,
       "ships": [
         {
           "name": "CMA CGM",
@@ -12161,6 +12162,12 @@
           "name": "CMA CGM NOTRE DAME",
           "imo": "1028035",
           "mmsi": "228499700",
+          "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM ADONIS",
+          "imo": "9882528",
+          "mmsi": "229752000",
           "via": "aisstream"
         }
       ]
@@ -18933,7 +18940,7 @@
       "source_date": "2026-11-10",
       "note": "Partial, and this entry is for MOL's non-container fleets. MOL's boxships are listed under Ocean Network Express (ONE).",
       "listed": 83,
-      "with_mmsi": 49,
+      "with_mmsi": 50,
       "ships": [
         {
           "name": "MOL Advantage",
@@ -19269,7 +19276,9 @@
         {
           "name": "MOL Pace",
           "imo": "9321017",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "565565000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MOL Paramount",
