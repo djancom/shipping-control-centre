@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-18 09:49",
+  "updated_uk": "2026-12-18 13:27",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -10007,8 +10007,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 371,
-      "with_mmsi": 330,
+      "listed": 373,
+      "with_mmsi": 332,
       "ships": [
         {
           "name": "CMA CGM",
@@ -12261,6 +12261,17 @@
           "name": "CMA CGM ATLANTIC",
           "imo": "1093468",
           "mmsi": "249420000",
+          "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM YUKON",
+          "mmsi": "256449000",
+          "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM CHIWAN",
+          "imo": "9224312",
+          "mmsi": "311001150",
           "via": "aisstream"
         }
       ]
