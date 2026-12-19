@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-19 01:43",
+  "updated_uk": "2026-12-19 06:26",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -117,7 +117,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
       "listed": 708,
-      "with_mmsi": 536,
+      "with_mmsi": 538,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -184,7 +184,9 @@
         {
           "name": "Arthur Maersk",
           "imo": "9260445",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636023058",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Axel Mærsk",
@@ -1459,7 +1461,9 @@
         {
           "name": "Maersk Integrator",
           "imo": "9664627",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "538010630",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Maersk Interceptor",
@@ -4320,8 +4324,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 964,
-      "with_mmsi": 736,
+      "listed": 966,
+      "with_mmsi": 739,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -7333,7 +7337,9 @@
         {
           "name": "MSC Taranto",
           "imo": "9475258",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636092247",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Tasmania",
@@ -10010,6 +10016,17 @@
           "imo": "9222273",
           "mmsi": "636024003",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC CHINA",
+          "mmsi": "636023087",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC SARYA III",
+          "imo": "9241451",
+          "mmsi": "636021492",
+          "via": "aisstream"
         }
       ]
     },
@@ -12323,8 +12340,8 @@
       "source": "Wikidata (CC0), ships with COSCO or OOCL in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Group list includes OOCL. Chartered ships without those prefixes are missing until heard or pasted in.",
-      "listed": 241,
-      "with_mmsi": 207,
+      "listed": 242,
+      "with_mmsi": 208,
       "ships": [
         {
           "name": "Cosco Aden",
@@ -13807,6 +13824,12 @@
           "imo": "9785782",
           "mmsi": "477286300",
           "via": "aisstream"
+        },
+        {
+          "name": "COSCO FAITH",
+          "mmsi": "563289100",
+          "via": "aisstream",
+          "imo": "9472141"
         }
       ]
     },
