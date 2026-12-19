@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-19 06:26",
+  "updated_uk": "2026-12-19 13:23",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -117,7 +117,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
       "listed": 708,
-      "with_mmsi": 538,
+      "with_mmsi": 539,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -1490,7 +1490,9 @@
         {
           "name": "Maersk Invincible",
           "imo": "9711858",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "538010632",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Maersk Involver",
@@ -4324,8 +4326,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 966,
-      "with_mmsi": 739,
+      "listed": 967,
+      "with_mmsi": 743,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -5102,7 +5104,9 @@
         {
           "name": "MSC Chloe",
           "imo": "9720483",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "255805855",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Clara",
@@ -6913,7 +6917,9 @@
         {
           "name": "MSC Rebecca",
           "imo": "9139505",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636026301",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Reef",
@@ -6984,7 +6990,9 @@
         {
           "name": "MSC Romane",
           "imo": "9745653",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "255805867",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Romania II",
@@ -10027,6 +10035,12 @@
           "imo": "9241451",
           "mmsi": "636021492",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC WAVE F",
+          "imo": "9232462",
+          "mmsi": "636021255",
+          "via": "aisstream"
         }
       ]
     },
@@ -10044,8 +10058,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 375,
-      "with_mmsi": 334,
+      "listed": 376,
+      "with_mmsi": 335,
       "ships": [
         {
           "name": "CMA CGM",
@@ -12321,6 +12335,12 @@
           "mmsi": "256995000",
           "via": "aisstream",
           "imo": "9295220"
+        },
+        {
+          "name": "CMA CGM APOLLON",
+          "imo": "9882516",
+          "mmsi": "229685000",
+          "via": "aisstream"
         }
       ]
     },
@@ -16735,7 +16755,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without those prefixes are missing until heard or pasted in.",
       "listed": 124,
-      "with_mmsi": 113,
+      "with_mmsi": 114,
       "ships": [
         {
           "name": "HMM Algeciras",
@@ -16894,7 +16914,9 @@
         {
           "name": "Hyundai Confidence",
           "imo": "9254848",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "255802360",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Hyundai Cosmopia",
