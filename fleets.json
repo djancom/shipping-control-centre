@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-19 13:23",
+  "updated_uk": "2026-12-19 13:38",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 708,
-      "with_mmsi": 539,
+      "listed": 709,
+      "with_mmsi": 540,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -4310,6 +4310,12 @@
           "imo": "9431290",
           "mmsi": "566141000",
           "via": "aisstream"
+        },
+        {
+          "name": "MAERSK NAIROBI",
+          "imo": "9356165",
+          "mmsi": "563044300",
+          "via": "aisstream"
         }
       ]
     },
@@ -4326,8 +4332,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 967,
-      "with_mmsi": 743,
+      "listed": 968,
+      "with_mmsi": 744,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -10041,6 +10047,12 @@
           "imo": "9232462",
           "mmsi": "636021255",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC IZMIR F",
+          "imo": "9127021",
+          "mmsi": "636017878",
+          "via": "aisstream"
         }
       ]
     },
@@ -12317,7 +12329,8 @@
         {
           "name": "CMA CGM YUKON",
           "mmsi": "256449000",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9732606"
         },
         {
           "name": "CMA CGM CHIWAN",
@@ -16754,8 +16767,8 @@
       "source": "Wikidata (CC0), ships with a HYUNDAI or HMM name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without those prefixes are missing until heard or pasted in.",
-      "listed": 124,
-      "with_mmsi": 114,
+      "listed": 125,
+      "with_mmsi": 115,
       "ships": [
         {
           "name": "HMM Algeciras",
@@ -17508,6 +17521,11 @@
           "mmsi": "440061000",
           "via": "aisstream",
           "imo": "9701293"
+        },
+        {
+          "name": "HMM ROTTERDAM",
+          "mmsi": "440328000",
+          "via": "aisstream"
         }
       ]
     },
