@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-20 20:20",
+  "updated_uk": "2026-12-20 22:32",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 713,
-      "with_mmsi": 546,
+      "listed": 714,
+      "with_mmsi": 547,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -4342,6 +4342,12 @@
           "imo": "9385972",
           "mmsi": "538012122",
           "via": "aisstream"
+        },
+        {
+          "name": "MAERSK NASSJO",
+          "imo": "9893876",
+          "mmsi": "636024345",
+          "via": "aisstream"
         }
       ]
     },
@@ -4359,7 +4365,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
       "listed": 970,
-      "with_mmsi": 749,
+      "with_mmsi": 750,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -7570,7 +7576,9 @@
         {
           "name": "MSC Vidhi",
           "imo": "9238739",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636016433",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Vidisha R.",
@@ -14931,8 +14939,8 @@
       "source": "Wikidata (CC0), ships with an EVER / Evergreen name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without an EVER prefix are missing until heard or pasted in.",
-      "listed": 319,
-      "with_mmsi": 269,
+      "listed": 320,
+      "with_mmsi": 270,
       "ships": [
         {
           "name": "Asia Evergreen",
@@ -16810,6 +16818,12 @@
           "imo": "9935349",
           "mmsi": "563247500",
           "via": "aisstream"
+        },
+        {
+          "name": "EVER SYMPHONY",
+          "mmsi": "352004524",
+          "via": "aisstream",
+          "imo": "9931757"
         }
       ]
     },
@@ -18896,8 +18910,8 @@
       "source": "Wikidata (CC0), ships with an NYK name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial, and this entry is for NYK's non-container fleets (car carriers, bulk, tankers and so on). NYK's boxships are listed under Ocean Network Express (ONE).",
-      "listed": 55,
-      "with_mmsi": 46,
+      "listed": 56,
+      "with_mmsi": 47,
       "ships": [
         {
           "name": "NYK Altair",
@@ -19238,6 +19252,12 @@
         {
           "name": "NYK SILVIA",
           "mmsi": "538010092",
+          "via": "aisstream"
+        },
+        {
+          "name": "NYK ISABEL",
+          "imo": "9387437",
+          "mmsi": "564938000",
           "via": "aisstream"
         }
       ]
