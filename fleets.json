@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-20 06:35",
+  "updated_uk": "2026-12-20 16:21",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -4356,8 +4356,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 968,
-      "with_mmsi": 744,
+      "listed": 969,
+      "with_mmsi": 746,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -5546,7 +5546,9 @@
         {
           "name": "MSC Faustina",
           "imo": "9447885",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "255915619",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Febe",
@@ -10077,6 +10079,12 @@
           "imo": "9127021",
           "mmsi": "636017878",
           "via": "aisstream"
+        },
+        {
+          "name": "MSC AAYA",
+          "imo": "9927263",
+          "mmsi": "636021770",
+          "via": "aisstream"
         }
       ]
     },
@@ -10094,8 +10102,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 376,
-      "with_mmsi": 335,
+      "listed": 377,
+      "with_mmsi": 336,
       "ships": [
         {
           "name": "CMA CGM",
@@ -12377,6 +12385,12 @@
           "name": "CMA CGM APOLLON",
           "imo": "9882516",
           "mmsi": "229685000",
+          "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM MOMBASA",
+          "imo": "9367815",
+          "mmsi": "229750000",
           "via": "aisstream"
         }
       ]
@@ -14851,7 +14865,8 @@
         {
           "name": "ONE HANOI",
           "mmsi": "431628000",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9588093"
         },
         {
           "name": "ONE NET",
