@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-20 18:34",
+  "updated_uk": "2026-12-20 20:20",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -117,7 +117,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
       "listed": 713,
-      "with_mmsi": 545,
+      "with_mmsi": 546,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -1263,7 +1263,9 @@
         {
           "name": "Maersk Fukuoka",
           "imo": "9308601",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "255805965",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Maersk Gabarus",
@@ -4357,7 +4359,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
       "listed": 970,
-      "with_mmsi": 748,
+      "with_mmsi": 749,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -7019,7 +7021,9 @@
         {
           "name": "MSC Rochelle",
           "imo": "9141297",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636016476",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Romane",
@@ -10110,7 +10114,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
       "listed": 377,
-      "with_mmsi": 336,
+      "with_mmsi": 337,
       "ships": [
         {
           "name": "CMA CGM",
@@ -10969,7 +10973,9 @@
         {
           "name": "CMA CGM Orca",
           "imo": "9318113",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636026530",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "CMA CGM Orfeo",
