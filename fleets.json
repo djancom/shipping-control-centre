@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-20 16:21",
+  "updated_uk": "2026-12-20 18:34",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -4356,8 +4356,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 969,
-      "with_mmsi": 746,
+      "listed": 970,
+      "with_mmsi": 748,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -6990,7 +6990,9 @@
         {
           "name": "MSC Riccarda II",
           "imo": "9449869",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "255806096",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Rifaya",
@@ -10084,6 +10086,11 @@
           "name": "MSC AAYA",
           "imo": "9927263",
           "mmsi": "636021770",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC MELATILDE",
+          "mmsi": "357240000",
           "via": "aisstream"
         }
       ]
@@ -14919,7 +14926,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without an EVER prefix are missing until heard or pasted in.",
       "listed": 319,
-      "with_mmsi": 268,
+      "with_mmsi": 269,
       "ships": [
         {
           "name": "Asia Evergreen",
@@ -14947,7 +14954,9 @@
         {
           "name": "Ever Acme",
           "imo": "9943267",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "563176600",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Ever Act",
@@ -16812,8 +16821,8 @@
       "source": "Wikidata (CC0), ships with a HYUNDAI or HMM name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without those prefixes are missing until heard or pasted in.",
-      "listed": 125,
-      "with_mmsi": 115,
+      "listed": 126,
+      "with_mmsi": 116,
       "ships": [
         {
           "name": "HMM Algeciras",
@@ -17570,6 +17579,11 @@
         {
           "name": "HMM ROTTERDAM",
           "mmsi": "440328000",
+          "via": "aisstream"
+        },
+        {
+          "name": "HMM HELSINKI",
+          "mmsi": "440288000",
           "via": "aisstream"
         }
       ]
