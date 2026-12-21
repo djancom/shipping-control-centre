@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-21 20:22",
+  "updated_uk": "2026-12-21 23:19",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -117,7 +117,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
       "listed": 715,
-      "with_mmsi": 551,
+      "with_mmsi": 552,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -2991,7 +2991,9 @@
         {
           "name": "Moscow Mærsk",
           "imo": "9778818",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "219864000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Mumbai Maersk",
