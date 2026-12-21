@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-21 16:18",
+  "updated_uk": "2026-12-21 20:22",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -14159,7 +14159,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. NYK, MOL and K Line container ships are operated as ONE. Chartered ships without an ONE prefix are missing until heard or pasted in.",
       "listed": 140,
-      "with_mmsi": 127,
+      "with_mmsi": 128,
       "ships": [
         {
           "name": "One Apus",
@@ -14312,7 +14312,9 @@
         {
           "name": "ONE Integrity",
           "imo": "9933119",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636022963",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "ONE Intelligence",
