@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-21 06:25",
+  "updated_uk": "2026-12-21 11:00",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 714,
-      "with_mmsi": 548,
+      "listed": 715,
+      "with_mmsi": 551,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -2308,7 +2308,9 @@
         {
           "name": "Maersk Sana",
           "imo": "9289922",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "563000400",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Maersk Santana",
@@ -2466,7 +2468,9 @@
         {
           "name": "Maersk Skarstind",
           "imo": "9740457",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636017103",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Maersk Sofia",
@@ -4351,6 +4355,12 @@
           "imo": "9893876",
           "mmsi": "636024345",
           "via": "aisstream"
+        },
+        {
+          "name": "ALEXANDRA MAERSK",
+          "imo": "9948786",
+          "mmsi": "219634000",
+          "via": "aisstream"
         }
       ]
     },
@@ -4367,8 +4377,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 971,
-      "with_mmsi": 753,
+      "listed": 972,
+      "with_mmsi": 754,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -10116,6 +10126,11 @@
           "name": "MSC TASMAN VI",
           "imo": "9189342",
           "mmsi": "636025020",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC SEAVIEW T/B 10",
+          "mmsi": "982487170",
           "via": "aisstream"
         }
       ]
@@ -16854,8 +16869,8 @@
       "source": "Wikidata (CC0), ships with a HYUNDAI or HMM name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without those prefixes are missing until heard or pasted in.",
-      "listed": 126,
-      "with_mmsi": 116,
+      "listed": 127,
+      "with_mmsi": 117,
       "ships": [
         {
           "name": "HMM Algeciras",
@@ -17612,11 +17627,18 @@
         {
           "name": "HMM ROTTERDAM",
           "mmsi": "440328000",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9868338"
         },
         {
           "name": "HMM HELSINKI",
           "mmsi": "440288000",
+          "via": "aisstream"
+        },
+        {
+          "name": "HYUNDAI SINGAPORE",
+          "imo": "9305685",
+          "mmsi": "212351000",
           "via": "aisstream"
         }
       ]
