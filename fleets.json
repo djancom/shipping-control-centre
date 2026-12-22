@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-22 04:19",
+  "updated_uk": "2026-12-22 10:27",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -4398,7 +4398,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
       "listed": 974,
-      "with_mmsi": 757,
+      "with_mmsi": 758,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -6089,7 +6089,9 @@
         {
           "name": "MSC Kim",
           "imo": "9351581",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636027144",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "MSC Kleven",
@@ -10182,8 +10184,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 379,
-      "with_mmsi": 340,
+      "listed": 380,
+      "with_mmsi": 341,
       "ships": [
         {
           "name": "CMA CGM",
@@ -12487,6 +12489,12 @@
           "name": "CMA CGM COPPER",
           "imo": "9996771",
           "mmsi": "248137000",
+          "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM INTEGRITY",
+          "imo": "9897781",
+          "mmsi": "229464000",
           "via": "aisstream"
         }
       ]
