@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-21 23:19",
+  "updated_uk": "2026-12-22 02:44",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 715,
-      "with_mmsi": 552,
+      "listed": 717,
+      "with_mmsi": 554,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -4362,6 +4362,17 @@
           "name": "ALEXANDRA MAERSK",
           "imo": "9948786",
           "mmsi": "219634000",
+          "via": "aisstream"
+        },
+        {
+          "name": "MAERSK JAKARTA",
+          "mmsi": "356853000",
+          "via": "aisstream"
+        },
+        {
+          "name": "MAERSK SANCHRISTOBAL",
+          "imo": "9699191",
+          "mmsi": "563051100",
           "via": "aisstream"
         }
       ]
@@ -10158,8 +10169,8 @@
       "source": "Wikidata (CC0), ships with CMA CGM in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without the CMA CGM prefix are missing until heard or pasted in.",
-      "listed": 377,
-      "with_mmsi": 337,
+      "listed": 378,
+      "with_mmsi": 338,
       "ships": [
         {
           "name": "CMA CGM",
@@ -12449,6 +12460,12 @@
           "name": "CMA CGM MOMBASA",
           "imo": "9367815",
           "mmsi": "229750000",
+          "via": "aisstream"
+        },
+        {
+          "name": "CMA CGM DAVAO",
+          "imo": "9347293",
+          "mmsi": "229865000",
           "via": "aisstream"
         }
       ]
