@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-22 10:27",
+  "updated_uk": "2026-12-22 18:01",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 718,
-      "with_mmsi": 555,
+      "listed": 719,
+      "with_mmsi": 556,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -4381,6 +4381,12 @@
           "imo": "9502972",
           "mmsi": "563274900",
           "via": "aisstream"
+        },
+        {
+          "name": "MAERSK EDIRNE",
+          "imo": "9502867",
+          "mmsi": "219769000",
+          "via": "aisstream"
         }
       ]
     },
@@ -4397,8 +4403,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 974,
-      "with_mmsi": 758,
+      "listed": 975,
+      "with_mmsi": 759,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -10166,6 +10172,11 @@
           "name": "MSC MIRA V",
           "imo": "9292266",
           "mmsi": "636026066",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC ENGLAND",
+          "mmsi": "636019395",
           "via": "aisstream"
         }
       ]
@@ -16933,8 +16944,8 @@
       "source": "Wikidata (CC0), ships with a HYUNDAI or HMM name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without those prefixes are missing until heard or pasted in.",
-      "listed": 127,
-      "with_mmsi": 117,
+      "listed": 128,
+      "with_mmsi": 119,
       "ships": [
         {
           "name": "HMM Algeciras",
@@ -17207,7 +17218,9 @@
         {
           "name": "Hyundai Highway",
           "imo": "9158575",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "353848000",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "Hyundai Hongkong",
@@ -17703,6 +17716,12 @@
           "name": "HYUNDAI SINGAPORE",
           "imo": "9305685",
           "mmsi": "212351000",
+          "via": "aisstream"
+        },
+        {
+          "name": "HMM GREEN",
+          "imo": "9998468",
+          "mmsi": "352005213",
           "via": "aisstream"
         }
       ]
@@ -18949,7 +18968,8 @@
         {
           "name": "ZIM USA",
           "mmsi": "538012001",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9945473"
         },
         {
           "name": "ZIM FALCON",
