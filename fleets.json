@@ -1,5 +1,5 @@
 {
-  "updated_uk": "2026-12-22 23:16",
+  "updated_uk": "2026-12-22 23:59",
   "note": "Curated fleet lists for the competitor tracker. David can add a company or ships by editing this file (see README). The hourly refresh may add ships or fill MMSIs when AISstream reports a matching name or IMO; it does not delete rows. Lists are not a complete census. Sources are official company pages and Wikidata (CC0), plus later AIS name matches.",
   "fleets": [
     {
@@ -116,8 +116,8 @@
       "source": "Wikidata (CC0), ships with Maersk in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Many chartered-in ships do not have Maersk in the name, so they are missing until they are added by hand or heard on AIS under a Maersk prefix.",
-      "listed": 719,
-      "with_mmsi": 557,
+      "listed": 720,
+      "with_mmsi": 558,
       "ships": [
         {
           "name": "Adrian Maersk",
@@ -4389,6 +4389,12 @@
           "imo": "9502867",
           "mmsi": "219769000",
           "via": "aisstream"
+        },
+        {
+          "name": "MAERSK EL BANCO",
+          "imo": "9964493",
+          "mmsi": "563223600",
+          "via": "aisstream"
         }
       ]
     },
@@ -4405,8 +4411,8 @@
       "source": "Wikidata (CC0), ships with an MSC name prefix, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships that do not carry an MSC prefix are missing until heard or pasted in.",
-      "listed": 976,
-      "with_mmsi": 760,
+      "listed": 977,
+      "with_mmsi": 761,
       "ships": [
         {
           "name": "MSC Abidjan",
@@ -8756,7 +8762,8 @@
         {
           "name": "MSC ARIA III",
           "mmsi": "636018594",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9374595"
         },
         {
           "name": "MSC NORA III",
@@ -9775,7 +9782,8 @@
         {
           "name": "MSC GEMMA",
           "mmsi": "636022603",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9936616"
         },
         {
           "name": "MSC VOYAGER III",
@@ -10179,11 +10187,18 @@
         {
           "name": "MSC ENGLAND",
           "mmsi": "636019395",
-          "via": "aisstream"
+          "via": "aisstream",
+          "imo": "9232890"
         },
         {
           "name": "MSC ABY X",
           "mmsi": "636020730",
+          "via": "aisstream"
+        },
+        {
+          "name": "MSC DAR ES SALAAM 3",
+          "imo": "9158525",
+          "mmsi": "636020712",
           "via": "aisstream"
         }
       ]
@@ -12535,8 +12550,8 @@
       "source": "Wikidata (CC0), ships with COSCO or OOCL in the name, plus AISstream name matches as they arrive.",
       "source_date": "2026-11-10",
       "note": "Partial. Group list includes OOCL. Chartered ships without those prefixes are missing until heard or pasted in.",
-      "listed": 242,
-      "with_mmsi": 208,
+      "listed": 243,
+      "with_mmsi": 209,
       "ships": [
         {
           "name": "Cosco Aden",
@@ -14025,6 +14040,11 @@
           "mmsi": "563289100",
           "via": "aisstream",
           "imo": "9472141"
+        },
+        {
+          "name": "COSCO UNIVERSE",
+          "mmsi": "477157400",
+          "via": "aisstream"
         }
       ]
     },
@@ -17757,7 +17777,7 @@
       "source_date": "2026-11-10",
       "note": "Partial. Chartered ships without a YM prefix are missing until heard or pasted in.",
       "listed": 140,
-      "with_mmsi": 114,
+      "with_mmsi": 115,
       "ships": [
         {
           "name": "YM Advance",
@@ -18345,7 +18365,9 @@
         {
           "name": "YM Wellspring",
           "imo": "9757230",
-          "via": "wikidata"
+          "via": "wikidata",
+          "mmsi": "636023250",
+          "mmsi_via": "aisstream-imo"
         },
         {
           "name": "YM West",
